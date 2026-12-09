@@ -1,6 +1,6 @@
 # ITサービスデスク分析（IT Service Desk Analytics）
 
-[Português](README.md) | [English](README.en.md) | **日本語**
+[Português](README.pt.md) | [English](README.md) | **日本語**
 
 ITサービスデスクの実績を分析するインタラクティブなダッシュボードです。SLA、バックログ、需要、チームの負荷、利用者満足度を、**3言語（ポルトガル語・英語・日本語）**に対応したStreamlitアプリで可視化します。
 
