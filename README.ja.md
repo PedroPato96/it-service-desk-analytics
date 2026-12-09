@@ -76,8 +76,6 @@ ITサービスデスクの実績を分析するインタラクティブなダッ
 4. **ダッシュボード：** フィルター、3言語対応、データに基づくインサイトを備えたStreamlitアプリ。
 5. **レビュー：** 数値、KPIの定義、提言の妥当性を確認。
 
-[`CLAUDE.md`](CLAUDE.md) にはClaude Code向けのプロジェクト規約を記載しています。
-
 ## 構成
 
 ```
@@ -88,11 +86,11 @@ it-service-desk-analytics/
 │   └── tickets.csv         # 生成された11,149件のチケット
 ├── src/
 │   ├── metrics.py          # KPIと集計（pandasのみ）
+│   ├── ui.py               # テーマ・CSS・UIコンポーネント
 │   └── i18n.py             # ポルトガル語・英語・日本語の翻訳
 ├── tests/
 │   └── test_metrics.py     # 指標・データ・翻訳のテスト
 ├── .streamlit/config.toml  # テーマ
-├── CLAUDE.md               # Claude Code向けプロジェクト情報
 └── requirements.txt
 ```
 

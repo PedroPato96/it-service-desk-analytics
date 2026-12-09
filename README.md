@@ -76,8 +76,6 @@ Filtros: período, categoria, prioridade, equipe e canal. Idioma: seletor no top
 4. **Dashboard:** app Streamlit com filtros, tradução para três idiomas e insights gerados a partir dos dados.
 5. **Revisão:** conferência dos números, das definições de KPI e da coerência das recomendações.
 
-O arquivo [`CLAUDE.md`](CLAUDE.md) documenta as convenções do projeto para o Claude Code.
-
 ## Estrutura
 
 ```
@@ -88,11 +86,11 @@ it-service-desk-analytics/
 │   └── tickets.csv         # 11.149 chamados gerados
 ├── src/
 │   ├── metrics.py          # KPIs e agregações (pandas puro)
+│   ├── ui.py               # Tema, CSS e componentes visuais
 │   └── i18n.py             # Traduções PT / EN / JA
 ├── tests/
 │   └── test_metrics.py     # Testes de métricas, dados e traduções
 ├── .streamlit/config.toml  # Tema
-├── CLAUDE.md               # Contexto do projeto para o Claude Code
 └── requirements.txt
 ```
 
