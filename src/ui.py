@@ -47,7 +47,7 @@ def sla_status(pct: float, target: float) -> str:
 # --------------------------------------------------------------------------- #
 # Number formatting per locale
 # --------------------------------------------------------------------------- #
-_NUM = re.compile(r"\d[\d,]*(?:\.\d+)?")
+_NUM = re.compile(r"\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+\.\d+")
 
 
 def localize_numbers(s: str, lang: str) -> str:
@@ -61,6 +61,17 @@ def num(x, digits: int, lang: str) -> str:
     if x is None or (isinstance(x, float) and math.isnan(x)):
         return "–"
     return localize_numbers(f"{x:,.{digits}f}", lang)
+
+
+def money(x: float, lang: str) -> str:
+    """Compact Brazilian-real amount: R$ 2,34 mi / R$ 2.34M / R$ 233.6万."""
+    if lang == "ja":
+        return f"R$ {x / 10_000:,.1f}万" if x >= 10_000 else f"R$ {x:,.0f}"
+    if x >= 1_000_000:
+        return "R$ " + (localize_numbers(f"{x / 1e6:.2f}", lang) + " mi" if lang == "pt" else f"{x / 1e6:.2f}M")
+    if x >= 1_000:
+        return "R$ " + (f"{x / 1e3:.0f} mil" if lang == "pt" else f"{x / 1e3:.0f}K")
+    return "R$ " + num(x, 0, lang)
 
 
 # --------------------------------------------------------------------------- #

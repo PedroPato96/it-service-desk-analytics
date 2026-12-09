@@ -1,0 +1,1751 @@
+employee_id,department,site
+EMP0001,Marketing,São Paulo
+EMP0002,Sales,São Paulo
+EMP0003,Logistics,São Paulo
+EMP0004,Operations,São Paulo
+EMP0005,Logistics,São Paulo
+EMP0006,Operations,Remote
+EMP0007,Logistics,São Paulo
+EMP0008,Logistics,Curitiba
+EMP0009,Finance,Rio de Janeiro
+EMP0010,IT,São Paulo
+EMP0011,Finance,Rio de Janeiro
+EMP0012,Marketing,São Paulo
+EMP0013,Sales,Rio de Janeiro
+EMP0014,Finance,São Paulo
+EMP0015,Sales,Remote
+EMP0016,Procurement,São Paulo
+EMP0017,IT,Remote
+EMP0018,HR,São Paulo
+EMP0019,Operations,Rio de Janeiro
+EMP0020,IT,Rio de Janeiro
+EMP0021,HR,Curitiba
+EMP0022,Logistics,Curitiba
+EMP0023,Logistics,Recife
+EMP0024,IT,Remote
+EMP0025,Marketing,São Paulo
+EMP0026,Logistics,São Paulo
+EMP0027,Procurement,São Paulo
+EMP0028,HR,Remote
+EMP0029,Operations,Remote
+EMP0030,Logistics,Rio de Janeiro
+EMP0031,Operations,Rio de Janeiro
+EMP0032,Logistics,São Paulo
+EMP0033,Procurement,Recife
+EMP0034,Sales,Recife
+EMP0035,Logistics,São Paulo
+EMP0036,Operations,São Paulo
+EMP0037,Logistics,São Paulo
+EMP0038,HR,São Paulo
+EMP0039,IT,Recife
+EMP0040,Finance,Remote
+EMP0041,Operations,São Paulo
+EMP0042,Finance,Remote
+EMP0043,Marketing,Rio de Janeiro
+EMP0044,Logistics,São Paulo
+EMP0045,Finance,São Paulo
+EMP0046,Sales,São Paulo
+EMP0047,IT,Remote
+EMP0048,HR,Remote
+EMP0049,Marketing,Rio de Janeiro
+EMP0050,Logistics,São Paulo
+EMP0051,Logistics,Curitiba
+EMP0052,Operations,São Paulo
+EMP0053,Procurement,Remote
+EMP0054,Operations,Remote
+EMP0055,HR,Recife
+EMP0056,Marketing,Recife
+EMP0057,Marketing,Recife
+EMP0058,Logistics,São Paulo
+EMP0059,Logistics,São Paulo
+EMP0060,Sales,São Paulo
+EMP0061,Logistics,Curitiba
+EMP0062,HR,Remote
+EMP0063,Logistics,São Paulo
+EMP0064,Logistics,Curitiba
+EMP0065,Finance,São Paulo
+EMP0066,Legal,Rio de Janeiro
+EMP0067,Sales,Curitiba
+EMP0068,HR,São Paulo
+EMP0069,IT,São Paulo
+EMP0070,IT,Recife
+EMP0071,Sales,São Paulo
+EMP0072,Logistics,São Paulo
+EMP0073,Sales,São Paulo
+EMP0074,HR,São Paulo
+EMP0075,Finance,Curitiba
+EMP0076,HR,Recife
+EMP0077,Finance,São Paulo
+EMP0078,Finance,São Paulo
+EMP0079,Operations,Recife
+EMP0080,Sales,São Paulo
+EMP0081,Operations,Curitiba
+EMP0082,Operations,Rio de Janeiro
+EMP0083,Logistics,Curitiba
+EMP0084,Legal,Rio de Janeiro
+EMP0085,Operations,Remote
+EMP0086,Finance,São Paulo
+EMP0087,Operations,São Paulo
+EMP0088,Operations,São Paulo
+EMP0089,Operations,Curitiba
+EMP0090,HR,São Paulo
+EMP0091,Finance,São Paulo
+EMP0092,Operations,São Paulo
+EMP0093,Logistics,Rio de Janeiro
+EMP0094,Logistics,Recife
+EMP0095,Operations,Recife
+EMP0096,Sales,São Paulo
+EMP0097,Finance,Remote
+EMP0098,Sales,Recife
+EMP0099,Logistics,São Paulo
+EMP0100,Procurement,São Paulo
+EMP0101,Logistics,Rio de Janeiro
+EMP0102,HR,Curitiba
+EMP0103,HR,São Paulo
+EMP0104,Operations,São Paulo
+EMP0105,Operations,Rio de Janeiro
+EMP0106,Logistics,São Paulo
+EMP0107,Marketing,São Paulo
+EMP0108,Marketing,São Paulo
+EMP0109,Operations,Remote
+EMP0110,Finance,São Paulo
+EMP0111,Finance,Curitiba
+EMP0112,Finance,Rio de Janeiro
+EMP0113,Operations,São Paulo
+EMP0114,Procurement,Remote
+EMP0115,Operations,São Paulo
+EMP0116,Logistics,São Paulo
+EMP0117,HR,Rio de Janeiro
+EMP0118,Sales,Remote
+EMP0119,Logistics,Recife
+EMP0120,Logistics,Curitiba
+EMP0121,Finance,São Paulo
+EMP0122,IT,São Paulo
+EMP0123,HR,São Paulo
+EMP0124,Sales,Remote
+EMP0125,Sales,Remote
+EMP0126,HR,São Paulo
+EMP0127,Logistics,Remote
+EMP0128,Marketing,Recife
+EMP0129,Sales,Rio de Janeiro
+EMP0130,HR,São Paulo
+EMP0131,IT,São Paulo
+EMP0132,Sales,Remote
+EMP0133,Logistics,Rio de Janeiro
+EMP0134,Logistics,Curitiba
+EMP0135,Operations,Curitiba
+EMP0136,IT,Curitiba
+EMP0137,Operations,Rio de Janeiro
+EMP0138,Sales,Remote
+EMP0139,Logistics,São Paulo
+EMP0140,Logistics,Rio de Janeiro
+EMP0141,Logistics,São Paulo
+EMP0142,Procurement,São Paulo
+EMP0143,Operations,São Paulo
+EMP0144,Marketing,Rio de Janeiro
+EMP0145,Finance,São Paulo
+EMP0146,Marketing,Remote
+EMP0147,Sales,Recife
+EMP0148,Sales,Remote
+EMP0149,Procurement,São Paulo
+EMP0150,Procurement,Recife
+EMP0151,Operations,Rio de Janeiro
+EMP0152,Finance,Recife
+EMP0153,Operations,São Paulo
+EMP0154,Sales,Remote
+EMP0155,Finance,Rio de Janeiro
+EMP0156,Operations,São Paulo
+EMP0157,Operations,São Paulo
+EMP0158,Procurement,Recife
+EMP0159,HR,Rio de Janeiro
+EMP0160,Logistics,São Paulo
+EMP0161,Operations,São Paulo
+EMP0162,Finance,Rio de Janeiro
+EMP0163,Logistics,São Paulo
+EMP0164,HR,São Paulo
+EMP0165,Logistics,Remote
+EMP0166,Sales,São Paulo
+EMP0167,Sales,Remote
+EMP0168,Operations,Recife
+EMP0169,IT,Remote
+EMP0170,Operations,Curitiba
+EMP0171,Sales,Rio de Janeiro
+EMP0172,Sales,Recife
+EMP0173,Marketing,Recife
+EMP0174,Procurement,Recife
+EMP0175,Procurement,São Paulo
+EMP0176,Sales,Curitiba
+EMP0177,Logistics,Remote
+EMP0178,Sales,Remote
+EMP0179,Procurement,São Paulo
+EMP0180,Operations,São Paulo
+EMP0181,Logistics,Rio de Janeiro
+EMP0182,IT,São Paulo
+EMP0183,Operations,São Paulo
+EMP0184,HR,São Paulo
+EMP0185,Logistics,São Paulo
+EMP0186,Legal,Curitiba
+EMP0187,Logistics,Remote
+EMP0188,Operations,São Paulo
+EMP0189,Operations,Remote
+EMP0190,Finance,Remote
+EMP0191,Logistics,Curitiba
+EMP0192,Logistics,São Paulo
+EMP0193,Sales,São Paulo
+EMP0194,HR,Rio de Janeiro
+EMP0195,Legal,São Paulo
+EMP0196,Procurement,Remote
+EMP0197,HR,Remote
+EMP0198,Logistics,Rio de Janeiro
+EMP0199,Finance,Rio de Janeiro
+EMP0200,Sales,São Paulo
+EMP0201,Sales,Recife
+EMP0202,Sales,Recife
+EMP0203,Sales,São Paulo
+EMP0204,Operations,Curitiba
+EMP0205,Operations,São Paulo
+EMP0206,Logistics,Rio de Janeiro
+EMP0207,Marketing,São Paulo
+EMP0208,Logistics,Rio de Janeiro
+EMP0209,Sales,Remote
+EMP0210,Logistics,Rio de Janeiro
+EMP0211,Logistics,São Paulo
+EMP0212,Marketing,Rio de Janeiro
+EMP0213,HR,São Paulo
+EMP0214,HR,Remote
+EMP0215,Finance,São Paulo
+EMP0216,Marketing,Rio de Janeiro
+EMP0217,Logistics,Rio de Janeiro
+EMP0218,Legal,São Paulo
+EMP0219,Operations,São Paulo
+EMP0220,Logistics,São Paulo
+EMP0221,Sales,Recife
+EMP0222,Logistics,Rio de Janeiro
+EMP0223,Marketing,Rio de Janeiro
+EMP0224,Marketing,São Paulo
+EMP0225,Sales,São Paulo
+EMP0226,Operations,São Paulo
+EMP0227,Procurement,São Paulo
+EMP0228,Logistics,Rio de Janeiro
+EMP0229,Finance,Rio de Janeiro
+EMP0230,HR,Recife
+EMP0231,Procurement,São Paulo
+EMP0232,Operations,Rio de Janeiro
+EMP0233,Logistics,Curitiba
+EMP0234,Operations,Remote
+EMP0235,Sales,Curitiba
+EMP0236,Operations,São Paulo
+EMP0237,HR,Rio de Janeiro
+EMP0238,Operations,Recife
+EMP0239,Legal,Rio de Janeiro
+EMP0240,Marketing,São Paulo
+EMP0241,Sales,Rio de Janeiro
+EMP0242,HR,Remote
+EMP0243,Logistics,São Paulo
+EMP0244,Operations,Rio de Janeiro
+EMP0245,Logistics,São Paulo
+EMP0246,Operations,São Paulo
+EMP0247,Operations,São Paulo
+EMP0248,Logistics,São Paulo
+EMP0249,HR,São Paulo
+EMP0250,IT,São Paulo
+EMP0251,Procurement,São Paulo
+EMP0252,Marketing,Remote
+EMP0253,Logistics,Curitiba
+EMP0254,Operations,São Paulo
+EMP0255,Procurement,Rio de Janeiro
+EMP0256,Logistics,Rio de Janeiro
+EMP0257,Operations,Rio de Janeiro
+EMP0258,Logistics,Curitiba
+EMP0259,Marketing,Rio de Janeiro
+EMP0260,Procurement,Rio de Janeiro
+EMP0261,Logistics,São Paulo
+EMP0262,Sales,Rio de Janeiro
+EMP0263,Sales,Rio de Janeiro
+EMP0264,Logistics,São Paulo
+EMP0265,HR,Curitiba
+EMP0266,HR,Rio de Janeiro
+EMP0267,Marketing,São Paulo
+EMP0268,HR,São Paulo
+EMP0269,Logistics,Curitiba
+EMP0270,Finance,São Paulo
+EMP0271,Procurement,Remote
+EMP0272,Logistics,São Paulo
+EMP0273,Operations,Rio de Janeiro
+EMP0274,Sales,São Paulo
+EMP0275,Logistics,São Paulo
+EMP0276,Finance,Rio de Janeiro
+EMP0277,IT,São Paulo
+EMP0278,Operations,São Paulo
+EMP0279,Logistics,Rio de Janeiro
+EMP0280,Operations,Rio de Janeiro
+EMP0281,Legal,Rio de Janeiro
+EMP0282,Sales,Recife
+EMP0283,Logistics,São Paulo
+EMP0284,Sales,Remote
+EMP0285,IT,São Paulo
+EMP0286,Operations,Recife
+EMP0287,Procurement,São Paulo
+EMP0288,Procurement,Remote
+EMP0289,Operations,Recife
+EMP0290,Finance,Recife
+EMP0291,Operations,Curitiba
+EMP0292,Logistics,Rio de Janeiro
+EMP0293,Procurement,Remote
+EMP0294,Operations,Curitiba
+EMP0295,HR,Rio de Janeiro
+EMP0296,Logistics,Recife
+EMP0297,Legal,Remote
+EMP0298,Sales,Rio de Janeiro
+EMP0299,Logistics,Curitiba
+EMP0300,IT,Rio de Janeiro
+EMP0301,Operations,Curitiba
+EMP0302,Operations,São Paulo
+EMP0303,Marketing,Remote
+EMP0304,Procurement,Recife
+EMP0305,Logistics,São Paulo
+EMP0306,HR,Curitiba
+EMP0307,Logistics,Recife
+EMP0308,Finance,Curitiba
+EMP0309,Sales,Rio de Janeiro
+EMP0310,Sales,São Paulo
+EMP0311,Procurement,São Paulo
+EMP0312,Finance,Curitiba
+EMP0313,Operations,São Paulo
+EMP0314,HR,Remote
+EMP0315,Finance,Recife
+EMP0316,Operations,Remote
+EMP0317,IT,Remote
+EMP0318,Legal,Remote
+EMP0319,Operations,Rio de Janeiro
+EMP0320,Operations,Recife
+EMP0321,Sales,São Paulo
+EMP0322,Operations,São Paulo
+EMP0323,Logistics,Remote
+EMP0324,Operations,São Paulo
+EMP0325,IT,São Paulo
+EMP0326,Marketing,Recife
+EMP0327,Marketing,Remote
+EMP0328,Sales,São Paulo
+EMP0329,Logistics,Remote
+EMP0330,Operations,Remote
+EMP0331,Logistics,Remote
+EMP0332,Operations,São Paulo
+EMP0333,Legal,São Paulo
+EMP0334,Operations,Remote
+EMP0335,IT,Rio de Janeiro
+EMP0336,Sales,Recife
+EMP0337,Operations,Curitiba
+EMP0338,Logistics,Remote
+EMP0339,Logistics,São Paulo
+EMP0340,Logistics,Recife
+EMP0341,Sales,São Paulo
+EMP0342,Logistics,Curitiba
+EMP0343,Procurement,Recife
+EMP0344,Procurement,São Paulo
+EMP0345,Finance,São Paulo
+EMP0346,Finance,Remote
+EMP0347,Sales,Rio de Janeiro
+EMP0348,Procurement,Curitiba
+EMP0349,Legal,São Paulo
+EMP0350,Sales,São Paulo
+EMP0351,HR,Curitiba
+EMP0352,Sales,Rio de Janeiro
+EMP0353,Operations,Remote
+EMP0354,Finance,São Paulo
+EMP0355,Procurement,Rio de Janeiro
+EMP0356,Sales,Remote
+EMP0357,Logistics,Curitiba
+EMP0358,Logistics,Rio de Janeiro
+EMP0359,Operations,Rio de Janeiro
+EMP0360,Marketing,São Paulo
+EMP0361,HR,Remote
+EMP0362,Logistics,São Paulo
+EMP0363,Logistics,Remote
+EMP0364,Procurement,Remote
+EMP0365,Logistics,Remote
+EMP0366,Finance,São Paulo
+EMP0367,Logistics,São Paulo
+EMP0368,Logistics,Rio de Janeiro
+EMP0369,Logistics,Remote
+EMP0370,Operations,Recife
+EMP0371,Marketing,Remote
+EMP0372,Procurement,São Paulo
+EMP0373,Marketing,São Paulo
+EMP0374,Sales,Rio de Janeiro
+EMP0375,HR,Remote
+EMP0376,Logistics,São Paulo
+EMP0377,Operations,Remote
+EMP0378,IT,Remote
+EMP0379,Finance,Rio de Janeiro
+EMP0380,Logistics,Curitiba
+EMP0381,HR,Remote
+EMP0382,Logistics,Rio de Janeiro
+EMP0383,Operations,São Paulo
+EMP0384,IT,São Paulo
+EMP0385,HR,São Paulo
+EMP0386,Logistics,São Paulo
+EMP0387,Logistics,São Paulo
+EMP0388,Logistics,São Paulo
+EMP0389,Logistics,Recife
+EMP0390,Procurement,Rio de Janeiro
+EMP0391,Procurement,Curitiba
+EMP0392,Operations,São Paulo
+EMP0393,Finance,São Paulo
+EMP0394,Finance,Remote
+EMP0395,Operations,São Paulo
+EMP0396,Logistics,São Paulo
+EMP0397,Operations,São Paulo
+EMP0398,Logistics,Remote
+EMP0399,Operations,São Paulo
+EMP0400,Operations,Rio de Janeiro
+EMP0401,Operations,Remote
+EMP0402,Operations,São Paulo
+EMP0403,Logistics,São Paulo
+EMP0404,Operations,Remote
+EMP0405,Marketing,São Paulo
+EMP0406,Marketing,São Paulo
+EMP0407,Logistics,Rio de Janeiro
+EMP0408,Operations,São Paulo
+EMP0409,Finance,São Paulo
+EMP0410,Finance,São Paulo
+EMP0411,Operations,Remote
+EMP0412,Logistics,Curitiba
+EMP0413,HR,São Paulo
+EMP0414,Operations,São Paulo
+EMP0415,Procurement,Remote
+EMP0416,Logistics,São Paulo
+EMP0417,Sales,Remote
+EMP0418,Operations,Recife
+EMP0419,Logistics,Recife
+EMP0420,HR,São Paulo
+EMP0421,Procurement,Remote
+EMP0422,Operations,Curitiba
+EMP0423,Marketing,São Paulo
+EMP0424,Logistics,Curitiba
+EMP0425,Logistics,São Paulo
+EMP0426,Procurement,Rio de Janeiro
+EMP0427,Logistics,Remote
+EMP0428,Finance,São Paulo
+EMP0429,Logistics,São Paulo
+EMP0430,Operations,Remote
+EMP0431,Marketing,São Paulo
+EMP0432,Logistics,São Paulo
+EMP0433,Operations,São Paulo
+EMP0434,Finance,Rio de Janeiro
+EMP0435,Procurement,Curitiba
+EMP0436,HR,São Paulo
+EMP0437,IT,Rio de Janeiro
+EMP0438,Logistics,Rio de Janeiro
+EMP0439,Logistics,São Paulo
+EMP0440,Finance,Remote
+EMP0441,Sales,São Paulo
+EMP0442,Finance,São Paulo
+EMP0443,IT,Remote
+EMP0444,IT,São Paulo
+EMP0445,Marketing,Recife
+EMP0446,Operations,Recife
+EMP0447,HR,Curitiba
+EMP0448,Logistics,Curitiba
+EMP0449,Logistics,Curitiba
+EMP0450,Finance,Remote
+EMP0451,Logistics,São Paulo
+EMP0452,Legal,Curitiba
+EMP0453,Procurement,Rio de Janeiro
+EMP0454,IT,São Paulo
+EMP0455,Sales,São Paulo
+EMP0456,Procurement,São Paulo
+EMP0457,Sales,São Paulo
+EMP0458,Marketing,Recife
+EMP0459,Operations,Rio de Janeiro
+EMP0460,Sales,Curitiba
+EMP0461,Finance,Curitiba
+EMP0462,Logistics,Rio de Janeiro
+EMP0463,Finance,São Paulo
+EMP0464,Marketing,Curitiba
+EMP0465,Sales,Curitiba
+EMP0466,Sales,São Paulo
+EMP0467,Marketing,Recife
+EMP0468,Marketing,Rio de Janeiro
+EMP0469,Sales,São Paulo
+EMP0470,Finance,São Paulo
+EMP0471,HR,Remote
+EMP0472,Operations,São Paulo
+EMP0473,Finance,São Paulo
+EMP0474,Sales,São Paulo
+EMP0475,Procurement,São Paulo
+EMP0476,Sales,São Paulo
+EMP0477,Operations,São Paulo
+EMP0478,Operations,Remote
+EMP0479,HR,São Paulo
+EMP0480,Logistics,Curitiba
+EMP0481,Sales,Rio de Janeiro
+EMP0482,Marketing,São Paulo
+EMP0483,Logistics,Recife
+EMP0484,Logistics,São Paulo
+EMP0485,Finance,Remote
+EMP0486,Procurement,Rio de Janeiro
+EMP0487,Marketing,São Paulo
+EMP0488,Legal,Remote
+EMP0489,IT,Curitiba
+EMP0490,Sales,São Paulo
+EMP0491,Logistics,Remote
+EMP0492,HR,São Paulo
+EMP0493,HR,Rio de Janeiro
+EMP0494,Operations,São Paulo
+EMP0495,Logistics,Remote
+EMP0496,Logistics,Curitiba
+EMP0497,Operations,Curitiba
+EMP0498,Sales,São Paulo
+EMP0499,Logistics,Remote
+EMP0500,Logistics,Rio de Janeiro
+EMP0501,Marketing,Curitiba
+EMP0502,Logistics,São Paulo
+EMP0503,Logistics,São Paulo
+EMP0504,IT,Remote
+EMP0505,Sales,Rio de Janeiro
+EMP0506,Sales,Remote
+EMP0507,Finance,São Paulo
+EMP0508,Operations,São Paulo
+EMP0509,HR,Recife
+EMP0510,Operations,São Paulo
+EMP0511,Marketing,São Paulo
+EMP0512,Operations,São Paulo
+EMP0513,IT,Remote
+EMP0514,Finance,Remote
+EMP0515,IT,Remote
+EMP0516,Operations,Remote
+EMP0517,Finance,Remote
+EMP0518,Logistics,Rio de Janeiro
+EMP0519,Finance,São Paulo
+EMP0520,Operations,Rio de Janeiro
+EMP0521,Logistics,São Paulo
+EMP0522,Procurement,Rio de Janeiro
+EMP0523,Marketing,São Paulo
+EMP0524,HR,São Paulo
+EMP0525,Finance,São Paulo
+EMP0526,Finance,São Paulo
+EMP0527,Operations,Recife
+EMP0528,Procurement,Rio de Janeiro
+EMP0529,Marketing,São Paulo
+EMP0530,Sales,Remote
+EMP0531,Logistics,Remote
+EMP0532,Operations,São Paulo
+EMP0533,Operations,São Paulo
+EMP0534,Marketing,São Paulo
+EMP0535,IT,Rio de Janeiro
+EMP0536,Logistics,Curitiba
+EMP0537,Finance,São Paulo
+EMP0538,Operations,Curitiba
+EMP0539,Operations,Rio de Janeiro
+EMP0540,Logistics,Rio de Janeiro
+EMP0541,HR,Rio de Janeiro
+EMP0542,HR,São Paulo
+EMP0543,Operations,São Paulo
+EMP0544,Logistics,Remote
+EMP0545,Operations,São Paulo
+EMP0546,Operations,São Paulo
+EMP0547,HR,Curitiba
+EMP0548,Logistics,São Paulo
+EMP0549,Logistics,Rio de Janeiro
+EMP0550,Marketing,São Paulo
+EMP0551,Legal,Remote
+EMP0552,Logistics,Curitiba
+EMP0553,Logistics,São Paulo
+EMP0554,Finance,São Paulo
+EMP0555,Sales,São Paulo
+EMP0556,Procurement,São Paulo
+EMP0557,Sales,Recife
+EMP0558,Logistics,Rio de Janeiro
+EMP0559,Logistics,São Paulo
+EMP0560,Sales,Recife
+EMP0561,Operations,Remote
+EMP0562,Sales,Rio de Janeiro
+EMP0563,Logistics,Remote
+EMP0564,Legal,Recife
+EMP0565,Sales,São Paulo
+EMP0566,Logistics,Remote
+EMP0567,Operations,Rio de Janeiro
+EMP0568,Logistics,São Paulo
+EMP0569,Procurement,São Paulo
+EMP0570,Operations,Curitiba
+EMP0571,Operations,Curitiba
+EMP0572,Logistics,Curitiba
+EMP0573,Marketing,Recife
+EMP0574,Operations,Rio de Janeiro
+EMP0575,Operations,Rio de Janeiro
+EMP0576,Operations,Recife
+EMP0577,Sales,São Paulo
+EMP0578,Sales,São Paulo
+EMP0579,IT,São Paulo
+EMP0580,Sales,São Paulo
+EMP0581,Logistics,Rio de Janeiro
+EMP0582,Finance,São Paulo
+EMP0583,Finance,Remote
+EMP0584,Finance,Rio de Janeiro
+EMP0585,Finance,Rio de Janeiro
+EMP0586,Marketing,São Paulo
+EMP0587,Finance,São Paulo
+EMP0588,Finance,Remote
+EMP0589,Logistics,São Paulo
+EMP0590,Operations,Rio de Janeiro
+EMP0591,Logistics,São Paulo
+EMP0592,Sales,Rio de Janeiro
+EMP0593,Marketing,Remote
+EMP0594,Finance,São Paulo
+EMP0595,Finance,São Paulo
+EMP0596,Marketing,São Paulo
+EMP0597,Logistics,São Paulo
+EMP0598,Sales,Recife
+EMP0599,HR,Remote
+EMP0600,Sales,São Paulo
+EMP0601,Operations,Remote
+EMP0602,Logistics,São Paulo
+EMP0603,Logistics,Remote
+EMP0604,HR,Curitiba
+EMP0605,Operations,São Paulo
+EMP0606,Operations,São Paulo
+EMP0607,Operations,São Paulo
+EMP0608,Marketing,Remote
+EMP0609,Legal,Rio de Janeiro
+EMP0610,Procurement,Remote
+EMP0611,Operations,São Paulo
+EMP0612,Finance,São Paulo
+EMP0613,Logistics,Rio de Janeiro
+EMP0614,Logistics,Remote
+EMP0615,Logistics,São Paulo
+EMP0616,Logistics,São Paulo
+EMP0617,Sales,Curitiba
+EMP0618,Finance,Recife
+EMP0619,Operations,São Paulo
+EMP0620,Operations,Curitiba
+EMP0621,HR,São Paulo
+EMP0622,Legal,Rio de Janeiro
+EMP0623,Sales,São Paulo
+EMP0624,Logistics,Remote
+EMP0625,IT,São Paulo
+EMP0626,Logistics,Curitiba
+EMP0627,Operations,Curitiba
+EMP0628,Sales,São Paulo
+EMP0629,Legal,Curitiba
+EMP0630,Logistics,Remote
+EMP0631,Finance,Remote
+EMP0632,Logistics,Remote
+EMP0633,Sales,São Paulo
+EMP0634,Procurement,São Paulo
+EMP0635,Sales,Recife
+EMP0636,Finance,Rio de Janeiro
+EMP0637,Logistics,São Paulo
+EMP0638,Finance,São Paulo
+EMP0639,Operations,Recife
+EMP0640,Finance,Rio de Janeiro
+EMP0641,Legal,São Paulo
+EMP0642,Logistics,São Paulo
+EMP0643,Marketing,Remote
+EMP0644,Sales,Rio de Janeiro
+EMP0645,Logistics,São Paulo
+EMP0646,HR,Rio de Janeiro
+EMP0647,Logistics,Curitiba
+EMP0648,Logistics,Curitiba
+EMP0649,IT,São Paulo
+EMP0650,Finance,Recife
+EMP0651,Sales,São Paulo
+EMP0652,IT,Remote
+EMP0653,Sales,Curitiba
+EMP0654,Operations,São Paulo
+EMP0655,Procurement,Curitiba
+EMP0656,Operations,Rio de Janeiro
+EMP0657,Sales,São Paulo
+EMP0658,Logistics,São Paulo
+EMP0659,HR,São Paulo
+EMP0660,Marketing,Curitiba
+EMP0661,Finance,Remote
+EMP0662,Operations,Rio de Janeiro
+EMP0663,Logistics,Curitiba
+EMP0664,Sales,São Paulo
+EMP0665,HR,Rio de Janeiro
+EMP0666,Logistics,Rio de Janeiro
+EMP0667,Finance,Recife
+EMP0668,Sales,São Paulo
+EMP0669,Operations,Rio de Janeiro
+EMP0670,Operations,São Paulo
+EMP0671,Logistics,São Paulo
+EMP0672,Sales,Rio de Janeiro
+EMP0673,Operations,São Paulo
+EMP0674,HR,São Paulo
+EMP0675,Sales,São Paulo
+EMP0676,Sales,São Paulo
+EMP0677,Sales,São Paulo
+EMP0678,Logistics,Curitiba
+EMP0679,IT,Remote
+EMP0680,Operations,Rio de Janeiro
+EMP0681,Logistics,São Paulo
+EMP0682,Finance,São Paulo
+EMP0683,Sales,Recife
+EMP0684,Operations,São Paulo
+EMP0685,Procurement,São Paulo
+EMP0686,Marketing,São Paulo
+EMP0687,Logistics,São Paulo
+EMP0688,Finance,Rio de Janeiro
+EMP0689,Logistics,Recife
+EMP0690,Finance,São Paulo
+EMP0691,Marketing,São Paulo
+EMP0692,Finance,Curitiba
+EMP0693,Legal,São Paulo
+EMP0694,Finance,São Paulo
+EMP0695,IT,São Paulo
+EMP0696,Sales,Rio de Janeiro
+EMP0697,Finance,São Paulo
+EMP0698,Legal,São Paulo
+EMP0699,Procurement,São Paulo
+EMP0700,Operations,São Paulo
+EMP0701,Operations,Rio de Janeiro
+EMP0702,Sales,São Paulo
+EMP0703,HR,Remote
+EMP0704,Operations,São Paulo
+EMP0705,HR,Remote
+EMP0706,HR,São Paulo
+EMP0707,Legal,São Paulo
+EMP0708,Logistics,São Paulo
+EMP0709,IT,São Paulo
+EMP0710,IT,São Paulo
+EMP0711,Finance,Remote
+EMP0712,Logistics,São Paulo
+EMP0713,Legal,São Paulo
+EMP0714,HR,São Paulo
+EMP0715,Sales,São Paulo
+EMP0716,Operations,São Paulo
+EMP0717,Finance,São Paulo
+EMP0718,Procurement,Recife
+EMP0719,Finance,Recife
+EMP0720,Marketing,Remote
+EMP0721,Logistics,São Paulo
+EMP0722,Logistics,Recife
+EMP0723,Finance,São Paulo
+EMP0724,Operations,São Paulo
+EMP0725,Finance,Remote
+EMP0726,Operations,São Paulo
+EMP0727,Sales,Curitiba
+EMP0728,Marketing,Rio de Janeiro
+EMP0729,Operations,Remote
+EMP0730,Logistics,Curitiba
+EMP0731,Marketing,Curitiba
+EMP0732,Procurement,Curitiba
+EMP0733,Logistics,São Paulo
+EMP0734,Sales,Rio de Janeiro
+EMP0735,Sales,Recife
+EMP0736,Procurement,Rio de Janeiro
+EMP0737,Finance,Curitiba
+EMP0738,Legal,São Paulo
+EMP0739,Sales,Rio de Janeiro
+EMP0740,HR,São Paulo
+EMP0741,Operations,Rio de Janeiro
+EMP0742,Logistics,Remote
+EMP0743,Operations,São Paulo
+EMP0744,Logistics,São Paulo
+EMP0745,Marketing,Rio de Janeiro
+EMP0746,Operations,São Paulo
+EMP0747,Procurement,Curitiba
+EMP0748,Procurement,São Paulo
+EMP0749,Marketing,Rio de Janeiro
+EMP0750,Sales,São Paulo
+EMP0751,Operations,Rio de Janeiro
+EMP0752,Operations,Rio de Janeiro
+EMP0753,Logistics,São Paulo
+EMP0754,Logistics,Curitiba
+EMP0755,Procurement,São Paulo
+EMP0756,Logistics,Remote
+EMP0757,Operations,Remote
+EMP0758,HR,Remote
+EMP0759,Operations,Rio de Janeiro
+EMP0760,Procurement,Recife
+EMP0761,Operations,Remote
+EMP0762,Finance,Rio de Janeiro
+EMP0763,Operations,Curitiba
+EMP0764,Operations,São Paulo
+EMP0765,Operations,São Paulo
+EMP0766,Finance,Curitiba
+EMP0767,Operations,Curitiba
+EMP0768,Logistics,Rio de Janeiro
+EMP0769,Sales,Recife
+EMP0770,Procurement,São Paulo
+EMP0771,Legal,Curitiba
+EMP0772,Finance,São Paulo
+EMP0773,Procurement,São Paulo
+EMP0774,Sales,Curitiba
+EMP0775,Logistics,São Paulo
+EMP0776,Operations,Rio de Janeiro
+EMP0777,Logistics,Remote
+EMP0778,Procurement,São Paulo
+EMP0779,HR,São Paulo
+EMP0780,Operations,Recife
+EMP0781,HR,São Paulo
+EMP0782,Logistics,Recife
+EMP0783,Procurement,São Paulo
+EMP0784,IT,Remote
+EMP0785,Marketing,Rio de Janeiro
+EMP0786,Finance,São Paulo
+EMP0787,HR,Rio de Janeiro
+EMP0788,Sales,São Paulo
+EMP0789,Operations,Curitiba
+EMP0790,Logistics,São Paulo
+EMP0791,Logistics,São Paulo
+EMP0792,Procurement,Remote
+EMP0793,HR,São Paulo
+EMP0794,Legal,São Paulo
+EMP0795,Logistics,Rio de Janeiro
+EMP0796,Finance,São Paulo
+EMP0797,Operations,Rio de Janeiro
+EMP0798,Logistics,São Paulo
+EMP0799,IT,Rio de Janeiro
+EMP0800,Finance,São Paulo
+EMP0801,Legal,Remote
+EMP0802,Finance,Rio de Janeiro
+EMP0803,Sales,Rio de Janeiro
+EMP0804,Sales,Rio de Janeiro
+EMP0805,HR,São Paulo
+EMP0806,Logistics,Remote
+EMP0807,Logistics,Recife
+EMP0808,Procurement,Remote
+EMP0809,Procurement,São Paulo
+EMP0810,Logistics,Curitiba
+EMP0811,Operations,São Paulo
+EMP0812,Marketing,Remote
+EMP0813,Operations,Rio de Janeiro
+EMP0814,Sales,Remote
+EMP0815,Operations,Curitiba
+EMP0816,Sales,Remote
+EMP0817,Logistics,São Paulo
+EMP0818,Operations,Remote
+EMP0819,Logistics,Rio de Janeiro
+EMP0820,Operations,São Paulo
+EMP0821,Logistics,Remote
+EMP0822,Legal,São Paulo
+EMP0823,HR,São Paulo
+EMP0824,Sales,Rio de Janeiro
+EMP0825,Logistics,São Paulo
+EMP0826,Procurement,Rio de Janeiro
+EMP0827,Operations,São Paulo
+EMP0828,Marketing,São Paulo
+EMP0829,Marketing,Curitiba
+EMP0830,Operations,Recife
+EMP0831,HR,Recife
+EMP0832,Operations,São Paulo
+EMP0833,Logistics,São Paulo
+EMP0834,Sales,Rio de Janeiro
+EMP0835,Sales,Recife
+EMP0836,Legal,São Paulo
+EMP0837,Operations,São Paulo
+EMP0838,Logistics,São Paulo
+EMP0839,Logistics,São Paulo
+EMP0840,Operations,Remote
+EMP0841,Logistics,São Paulo
+EMP0842,Logistics,São Paulo
+EMP0843,Logistics,Remote
+EMP0844,Operations,São Paulo
+EMP0845,Procurement,São Paulo
+EMP0846,Marketing,Curitiba
+EMP0847,Marketing,Recife
+EMP0848,Finance,São Paulo
+EMP0849,Finance,Rio de Janeiro
+EMP0850,Operations,Remote
+EMP0851,Legal,Remote
+EMP0852,HR,São Paulo
+EMP0853,Finance,São Paulo
+EMP0854,Sales,Rio de Janeiro
+EMP0855,Finance,Rio de Janeiro
+EMP0856,IT,Rio de Janeiro
+EMP0857,Finance,Rio de Janeiro
+EMP0858,Operations,São Paulo
+EMP0859,HR,São Paulo
+EMP0860,Procurement,Rio de Janeiro
+EMP0861,Sales,Rio de Janeiro
+EMP0862,Marketing,São Paulo
+EMP0863,Procurement,Curitiba
+EMP0864,Procurement,Rio de Janeiro
+EMP0865,Operations,Curitiba
+EMP0866,Logistics,Recife
+EMP0867,HR,Recife
+EMP0868,Operations,Recife
+EMP0869,Legal,Remote
+EMP0870,HR,Remote
+EMP0871,Logistics,São Paulo
+EMP0872,HR,Remote
+EMP0873,Operations,Remote
+EMP0874,Sales,São Paulo
+EMP0875,HR,São Paulo
+EMP0876,Legal,São Paulo
+EMP0877,Logistics,São Paulo
+EMP0878,Finance,Curitiba
+EMP0879,Finance,Curitiba
+EMP0880,Operations,Recife
+EMP0881,HR,São Paulo
+EMP0882,Logistics,São Paulo
+EMP0883,Operations,Rio de Janeiro
+EMP0884,Procurement,São Paulo
+EMP0885,Logistics,São Paulo
+EMP0886,Operations,São Paulo
+EMP0887,Logistics,São Paulo
+EMP0888,Procurement,São Paulo
+EMP0889,Logistics,São Paulo
+EMP0890,Operations,São Paulo
+EMP0891,Finance,São Paulo
+EMP0892,Logistics,São Paulo
+EMP0893,Logistics,São Paulo
+EMP0894,Logistics,São Paulo
+EMP0895,Operations,Curitiba
+EMP0896,Sales,São Paulo
+EMP0897,IT,Rio de Janeiro
+EMP0898,Operations,Recife
+EMP0899,HR,São Paulo
+EMP0900,Finance,Rio de Janeiro
+EMP0901,HR,Curitiba
+EMP0902,Logistics,Curitiba
+EMP0903,Logistics,Curitiba
+EMP0904,Finance,Rio de Janeiro
+EMP0905,Operations,Rio de Janeiro
+EMP0906,HR,Recife
+EMP0907,Operations,São Paulo
+EMP0908,Operations,Curitiba
+EMP0909,Marketing,Recife
+EMP0910,Operations,Remote
+EMP0911,Operations,São Paulo
+EMP0912,Logistics,Recife
+EMP0913,Operations,Remote
+EMP0914,Operations,Recife
+EMP0915,HR,Recife
+EMP0916,Operations,Rio de Janeiro
+EMP0917,Finance,Rio de Janeiro
+EMP0918,Sales,Remote
+EMP0919,IT,São Paulo
+EMP0920,IT,Recife
+EMP0921,Marketing,Rio de Janeiro
+EMP0922,Marketing,Remote
+EMP0923,Logistics,Rio de Janeiro
+EMP0924,Logistics,São Paulo
+EMP0925,Operations,São Paulo
+EMP0926,Logistics,São Paulo
+EMP0927,Sales,São Paulo
+EMP0928,Sales,São Paulo
+EMP0929,HR,Rio de Janeiro
+EMP0930,HR,Recife
+EMP0931,Sales,São Paulo
+EMP0932,Finance,Recife
+EMP0933,Logistics,São Paulo
+EMP0934,Procurement,Remote
+EMP0935,Procurement,Remote
+EMP0936,Logistics,Rio de Janeiro
+EMP0937,Marketing,Recife
+EMP0938,Marketing,São Paulo
+EMP0939,Finance,São Paulo
+EMP0940,Finance,São Paulo
+EMP0941,Operations,São Paulo
+EMP0942,IT,São Paulo
+EMP0943,IT,São Paulo
+EMP0944,Operations,Remote
+EMP0945,Sales,Recife
+EMP0946,Operations,Rio de Janeiro
+EMP0947,Finance,Recife
+EMP0948,Logistics,Rio de Janeiro
+EMP0949,Finance,São Paulo
+EMP0950,Finance,Recife
+EMP0951,HR,Curitiba
+EMP0952,HR,Recife
+EMP0953,Operations,Recife
+EMP0954,Sales,Recife
+EMP0955,Operations,São Paulo
+EMP0956,Finance,Rio de Janeiro
+EMP0957,Operations,São Paulo
+EMP0958,Procurement,Rio de Janeiro
+EMP0959,HR,Rio de Janeiro
+EMP0960,Finance,São Paulo
+EMP0961,Operations,Remote
+EMP0962,Legal,Curitiba
+EMP0963,Procurement,Recife
+EMP0964,Logistics,Rio de Janeiro
+EMP0965,HR,Curitiba
+EMP0966,HR,Rio de Janeiro
+EMP0967,Procurement,São Paulo
+EMP0968,Logistics,São Paulo
+EMP0969,Operations,Recife
+EMP0970,Marketing,Remote
+EMP0971,Sales,São Paulo
+EMP0972,Marketing,Rio de Janeiro
+EMP0973,Logistics,Rio de Janeiro
+EMP0974,HR,Remote
+EMP0975,Procurement,São Paulo
+EMP0976,IT,Remote
+EMP0977,Logistics,São Paulo
+EMP0978,Operations,São Paulo
+EMP0979,Logistics,São Paulo
+EMP0980,Operations,São Paulo
+EMP0981,IT,Curitiba
+EMP0982,IT,São Paulo
+EMP0983,Sales,São Paulo
+EMP0984,Procurement,Curitiba
+EMP0985,Finance,Recife
+EMP0986,Finance,São Paulo
+EMP0987,Procurement,São Paulo
+EMP0988,Procurement,São Paulo
+EMP0989,Logistics,Curitiba
+EMP0990,Logistics,Rio de Janeiro
+EMP0991,Marketing,São Paulo
+EMP0992,Operations,Rio de Janeiro
+EMP0993,Operations,São Paulo
+EMP0994,Operations,São Paulo
+EMP0995,Operations,Rio de Janeiro
+EMP0996,HR,Recife
+EMP0997,IT,Remote
+EMP0998,Logistics,São Paulo
+EMP0999,Finance,São Paulo
+EMP1000,Logistics,Rio de Janeiro
+EMP1001,Operations,São Paulo
+EMP1002,Sales,Rio de Janeiro
+EMP1003,Logistics,São Paulo
+EMP1004,HR,São Paulo
+EMP1005,Sales,Rio de Janeiro
+EMP1006,Logistics,Rio de Janeiro
+EMP1007,Operations,Remote
+EMP1008,Finance,São Paulo
+EMP1009,Sales,Remote
+EMP1010,Operations,São Paulo
+EMP1011,Sales,Recife
+EMP1012,Finance,Remote
+EMP1013,Operations,São Paulo
+EMP1014,Finance,Rio de Janeiro
+EMP1015,Logistics,Recife
+EMP1016,Operations,Rio de Janeiro
+EMP1017,Logistics,Rio de Janeiro
+EMP1018,Sales,São Paulo
+EMP1019,Sales,Rio de Janeiro
+EMP1020,Sales,Remote
+EMP1021,Finance,Remote
+EMP1022,Procurement,Rio de Janeiro
+EMP1023,Finance,Rio de Janeiro
+EMP1024,Operations,Rio de Janeiro
+EMP1025,Legal,São Paulo
+EMP1026,Marketing,Remote
+EMP1027,Sales,São Paulo
+EMP1028,Operations,São Paulo
+EMP1029,IT,Curitiba
+EMP1030,Procurement,Rio de Janeiro
+EMP1031,Finance,Remote
+EMP1032,Procurement,São Paulo
+EMP1033,Finance,Rio de Janeiro
+EMP1034,Finance,Remote
+EMP1035,Procurement,Recife
+EMP1036,Operations,São Paulo
+EMP1037,Operations,Curitiba
+EMP1038,Operations,São Paulo
+EMP1039,IT,Rio de Janeiro
+EMP1040,Logistics,São Paulo
+EMP1041,Logistics,São Paulo
+EMP1042,Sales,Curitiba
+EMP1043,HR,Remote
+EMP1044,Operations,Recife
+EMP1045,Marketing,São Paulo
+EMP1046,Operations,Rio de Janeiro
+EMP1047,Sales,Rio de Janeiro
+EMP1048,Logistics,Rio de Janeiro
+EMP1049,Operations,São Paulo
+EMP1050,Marketing,Recife
+EMP1051,Logistics,Rio de Janeiro
+EMP1052,Sales,Remote
+EMP1053,HR,Recife
+EMP1054,Logistics,Curitiba
+EMP1055,Sales,Curitiba
+EMP1056,Operations,São Paulo
+EMP1057,Operations,Curitiba
+EMP1058,IT,São Paulo
+EMP1059,Marketing,Rio de Janeiro
+EMP1060,Operations,São Paulo
+EMP1061,Operations,São Paulo
+EMP1062,Procurement,Rio de Janeiro
+EMP1063,Legal,Rio de Janeiro
+EMP1064,Legal,Rio de Janeiro
+EMP1065,Operations,Rio de Janeiro
+EMP1066,HR,São Paulo
+EMP1067,Procurement,Rio de Janeiro
+EMP1068,HR,Rio de Janeiro
+EMP1069,Sales,Curitiba
+EMP1070,Finance,São Paulo
+EMP1071,Logistics,Rio de Janeiro
+EMP1072,Logistics,São Paulo
+EMP1073,Marketing,Remote
+EMP1074,Procurement,São Paulo
+EMP1075,IT,Rio de Janeiro
+EMP1076,IT,São Paulo
+EMP1077,Marketing,São Paulo
+EMP1078,Logistics,Remote
+EMP1079,Logistics,São Paulo
+EMP1080,Finance,São Paulo
+EMP1081,Operations,São Paulo
+EMP1082,Finance,São Paulo
+EMP1083,Operations,Remote
+EMP1084,Finance,Recife
+EMP1085,Operations,São Paulo
+EMP1086,Sales,Remote
+EMP1087,Logistics,São Paulo
+EMP1088,HR,São Paulo
+EMP1089,Logistics,Rio de Janeiro
+EMP1090,Logistics,Rio de Janeiro
+EMP1091,Operations,São Paulo
+EMP1092,Sales,Rio de Janeiro
+EMP1093,HR,Rio de Janeiro
+EMP1094,HR,Recife
+EMP1095,Logistics,Curitiba
+EMP1096,Finance,Remote
+EMP1097,Sales,São Paulo
+EMP1098,Sales,Remote
+EMP1099,Operations,São Paulo
+EMP1100,Sales,Rio de Janeiro
+EMP1101,Sales,Rio de Janeiro
+EMP1102,Sales,Rio de Janeiro
+EMP1103,IT,São Paulo
+EMP1104,Logistics,Curitiba
+EMP1105,Logistics,Recife
+EMP1106,Finance,São Paulo
+EMP1107,Marketing,São Paulo
+EMP1108,Procurement,São Paulo
+EMP1109,Marketing,São Paulo
+EMP1110,Logistics,São Paulo
+EMP1111,Operations,Curitiba
+EMP1112,Logistics,São Paulo
+EMP1113,IT,Remote
+EMP1114,Marketing,São Paulo
+EMP1115,IT,Remote
+EMP1116,Operations,Recife
+EMP1117,Operations,São Paulo
+EMP1118,Operations,São Paulo
+EMP1119,Finance,Remote
+EMP1120,Logistics,São Paulo
+EMP1121,Procurement,Recife
+EMP1122,Marketing,Remote
+EMP1123,Logistics,Remote
+EMP1124,Logistics,Recife
+EMP1125,HR,Remote
+EMP1126,Operations,Rio de Janeiro
+EMP1127,Operations,São Paulo
+EMP1128,Sales,Remote
+EMP1129,HR,Rio de Janeiro
+EMP1130,Sales,Rio de Janeiro
+EMP1131,Legal,Curitiba
+EMP1132,Logistics,Rio de Janeiro
+EMP1133,Sales,Curitiba
+EMP1134,Finance,Rio de Janeiro
+EMP1135,Operations,São Paulo
+EMP1136,Logistics,São Paulo
+EMP1137,Logistics,Recife
+EMP1138,Marketing,Recife
+EMP1139,HR,São Paulo
+EMP1140,Operations,Rio de Janeiro
+EMP1141,Operations,São Paulo
+EMP1142,Logistics,São Paulo
+EMP1143,Finance,São Paulo
+EMP1144,HR,Remote
+EMP1145,Procurement,São Paulo
+EMP1146,HR,Remote
+EMP1147,HR,São Paulo
+EMP1148,Sales,Recife
+EMP1149,Logistics,Rio de Janeiro
+EMP1150,Procurement,São Paulo
+EMP1151,Operations,Rio de Janeiro
+EMP1152,HR,Curitiba
+EMP1153,Finance,São Paulo
+EMP1154,HR,São Paulo
+EMP1155,Logistics,Curitiba
+EMP1156,Finance,São Paulo
+EMP1157,Logistics,São Paulo
+EMP1158,Legal,Remote
+EMP1159,Operations,Curitiba
+EMP1160,Operations,São Paulo
+EMP1161,Finance,São Paulo
+EMP1162,Legal,Remote
+EMP1163,Operations,Recife
+EMP1164,Marketing,São Paulo
+EMP1165,Operations,Rio de Janeiro
+EMP1166,Finance,Curitiba
+EMP1167,Operations,Recife
+EMP1168,IT,Rio de Janeiro
+EMP1169,Logistics,São Paulo
+EMP1170,Logistics,Remote
+EMP1171,Logistics,Curitiba
+EMP1172,Finance,Rio de Janeiro
+EMP1173,Sales,Rio de Janeiro
+EMP1174,Sales,Rio de Janeiro
+EMP1175,Sales,São Paulo
+EMP1176,Sales,São Paulo
+EMP1177,HR,São Paulo
+EMP1178,Logistics,Rio de Janeiro
+EMP1179,Finance,São Paulo
+EMP1180,Legal,Remote
+EMP1181,Operations,São Paulo
+EMP1182,Operations,São Paulo
+EMP1183,Marketing,Recife
+EMP1184,HR,São Paulo
+EMP1185,Logistics,Rio de Janeiro
+EMP1186,Operations,São Paulo
+EMP1187,Logistics,Curitiba
+EMP1188,Logistics,Rio de Janeiro
+EMP1189,Finance,Rio de Janeiro
+EMP1190,Logistics,São Paulo
+EMP1191,Operations,São Paulo
+EMP1192,Marketing,São Paulo
+EMP1193,Logistics,Rio de Janeiro
+EMP1194,Marketing,São Paulo
+EMP1195,IT,Rio de Janeiro
+EMP1196,IT,Rio de Janeiro
+EMP1197,Sales,São Paulo
+EMP1198,IT,Rio de Janeiro
+EMP1199,Logistics,Rio de Janeiro
+EMP1200,Logistics,Recife
+EMP1201,IT,Remote
+EMP1202,Operations,São Paulo
+EMP1203,Logistics,São Paulo
+EMP1204,IT,Remote
+EMP1205,Operations,Remote
+EMP1206,IT,Rio de Janeiro
+EMP1207,Marketing,Recife
+EMP1208,Finance,São Paulo
+EMP1209,Operations,São Paulo
+EMP1210,Sales,Rio de Janeiro
+EMP1211,HR,Remote
+EMP1212,Logistics,Rio de Janeiro
+EMP1213,Finance,Remote
+EMP1214,Logistics,Rio de Janeiro
+EMP1215,Legal,Recife
+EMP1216,Operations,Remote
+EMP1217,Procurement,São Paulo
+EMP1218,Logistics,Recife
+EMP1219,Finance,São Paulo
+EMP1220,Operations,Remote
+EMP1221,Operations,São Paulo
+EMP1222,Procurement,São Paulo
+EMP1223,HR,Rio de Janeiro
+EMP1224,Legal,Curitiba
+EMP1225,Sales,São Paulo
+EMP1226,HR,São Paulo
+EMP1227,Finance,São Paulo
+EMP1228,Operations,Recife
+EMP1229,Logistics,São Paulo
+EMP1230,Finance,São Paulo
+EMP1231,Sales,Remote
+EMP1232,Procurement,Rio de Janeiro
+EMP1233,Sales,Curitiba
+EMP1234,Logistics,Curitiba
+EMP1235,Operations,São Paulo
+EMP1236,Operations,São Paulo
+EMP1237,Logistics,São Paulo
+EMP1238,Procurement,Rio de Janeiro
+EMP1239,Logistics,Rio de Janeiro
+EMP1240,Procurement,Remote
+EMP1241,HR,São Paulo
+EMP1242,Operations,São Paulo
+EMP1243,Operations,Remote
+EMP1244,Finance,São Paulo
+EMP1245,Sales,Rio de Janeiro
+EMP1246,Sales,São Paulo
+EMP1247,Sales,Recife
+EMP1248,Procurement,Rio de Janeiro
+EMP1249,HR,Remote
+EMP1250,Finance,Rio de Janeiro
+EMP1251,Finance,São Paulo
+EMP1252,Sales,São Paulo
+EMP1253,Sales,São Paulo
+EMP1254,Finance,Remote
+EMP1255,Finance,São Paulo
+EMP1256,HR,São Paulo
+EMP1257,Logistics,Recife
+EMP1258,Procurement,Rio de Janeiro
+EMP1259,Legal,Rio de Janeiro
+EMP1260,Logistics,Rio de Janeiro
+EMP1261,Logistics,São Paulo
+EMP1262,Operations,São Paulo
+EMP1263,Logistics,Rio de Janeiro
+EMP1264,Operations,Remote
+EMP1265,Sales,São Paulo
+EMP1266,HR,Curitiba
+EMP1267,Sales,São Paulo
+EMP1268,Finance,Remote
+EMP1269,Finance,Remote
+EMP1270,Finance,São Paulo
+EMP1271,Finance,São Paulo
+EMP1272,Sales,São Paulo
+EMP1273,Logistics,São Paulo
+EMP1274,Operations,São Paulo
+EMP1275,Procurement,São Paulo
+EMP1276,Logistics,Curitiba
+EMP1277,Logistics,São Paulo
+EMP1278,Marketing,São Paulo
+EMP1279,Operations,Curitiba
+EMP1280,Operations,Remote
+EMP1281,Legal,Rio de Janeiro
+EMP1282,Finance,Remote
+EMP1283,Finance,Curitiba
+EMP1284,HR,Curitiba
+EMP1285,Finance,São Paulo
+EMP1286,Finance,Rio de Janeiro
+EMP1287,Procurement,São Paulo
+EMP1288,HR,Recife
+EMP1289,Logistics,Rio de Janeiro
+EMP1290,Finance,São Paulo
+EMP1291,Procurement,São Paulo
+EMP1292,Logistics,São Paulo
+EMP1293,Procurement,Rio de Janeiro
+EMP1294,Finance,Curitiba
+EMP1295,HR,São Paulo
+EMP1296,IT,Remote
+EMP1297,Logistics,São Paulo
+EMP1298,Finance,Remote
+EMP1299,Finance,Rio de Janeiro
+EMP1300,Logistics,Rio de Janeiro
+EMP1301,Operations,Rio de Janeiro
+EMP1302,Procurement,Recife
+EMP1303,Logistics,Remote
+EMP1304,Finance,São Paulo
+EMP1305,Operations,São Paulo
+EMP1306,Finance,São Paulo
+EMP1307,Legal,Curitiba
+EMP1308,Operations,São Paulo
+EMP1309,Procurement,Remote
+EMP1310,Logistics,Recife
+EMP1311,HR,Curitiba
+EMP1312,Finance,São Paulo
+EMP1313,HR,São Paulo
+EMP1314,Procurement,São Paulo
+EMP1315,Logistics,Curitiba
+EMP1316,HR,São Paulo
+EMP1317,Logistics,São Paulo
+EMP1318,Marketing,Remote
+EMP1319,Logistics,Rio de Janeiro
+EMP1320,Operations,São Paulo
+EMP1321,Logistics,Recife
+EMP1322,IT,São Paulo
+EMP1323,Logistics,São Paulo
+EMP1324,Marketing,Remote
+EMP1325,Marketing,São Paulo
+EMP1326,Finance,São Paulo
+EMP1327,Operations,São Paulo
+EMP1328,Operations,São Paulo
+EMP1329,HR,São Paulo
+EMP1330,Finance,Rio de Janeiro
+EMP1331,Sales,São Paulo
+EMP1332,Sales,Rio de Janeiro
+EMP1333,Finance,Remote
+EMP1334,Finance,São Paulo
+EMP1335,Operations,São Paulo
+EMP1336,Procurement,São Paulo
+EMP1337,Marketing,Recife
+EMP1338,IT,São Paulo
+EMP1339,Logistics,São Paulo
+EMP1340,Operations,São Paulo
+EMP1341,Operations,São Paulo
+EMP1342,Sales,Curitiba
+EMP1343,Marketing,Rio de Janeiro
+EMP1344,Sales,São Paulo
+EMP1345,Logistics,São Paulo
+EMP1346,IT,São Paulo
+EMP1347,HR,São Paulo
+EMP1348,Procurement,São Paulo
+EMP1349,IT,Recife
+EMP1350,Operations,Remote
+EMP1351,Procurement,São Paulo
+EMP1352,Operations,São Paulo
+EMP1353,Operations,Rio de Janeiro
+EMP1354,Finance,São Paulo
+EMP1355,HR,Remote
+EMP1356,HR,São Paulo
+EMP1357,Marketing,Rio de Janeiro
+EMP1358,Sales,Rio de Janeiro
+EMP1359,Marketing,Curitiba
+EMP1360,Finance,São Paulo
+EMP1361,Operations,São Paulo
+EMP1362,HR,Curitiba
+EMP1363,Marketing,São Paulo
+EMP1364,Procurement,São Paulo
+EMP1365,Logistics,São Paulo
+EMP1366,Marketing,Remote
+EMP1367,Logistics,São Paulo
+EMP1368,Logistics,Curitiba
+EMP1369,IT,São Paulo
+EMP1370,Finance,Curitiba
+EMP1371,Finance,São Paulo
+EMP1372,Sales,Curitiba
+EMP1373,Finance,Curitiba
+EMP1374,Operations,Curitiba
+EMP1375,Marketing,São Paulo
+EMP1376,HR,São Paulo
+EMP1377,Logistics,São Paulo
+EMP1378,Operations,São Paulo
+EMP1379,Finance,Curitiba
+EMP1380,Sales,São Paulo
+EMP1381,Operations,Rio de Janeiro
+EMP1382,Finance,São Paulo
+EMP1383,Operations,São Paulo
+EMP1384,Finance,São Paulo
+EMP1385,Operations,São Paulo
+EMP1386,Finance,Remote
+EMP1387,Sales,São Paulo
+EMP1388,Operations,Rio de Janeiro
+EMP1389,Sales,São Paulo
+EMP1390,Finance,Rio de Janeiro
+EMP1391,Logistics,São Paulo
+EMP1392,Legal,São Paulo
+EMP1393,Sales,Rio de Janeiro
+EMP1394,HR,Rio de Janeiro
+EMP1395,Sales,Recife
+EMP1396,Logistics,Rio de Janeiro
+EMP1397,Procurement,São Paulo
+EMP1398,HR,São Paulo
+EMP1399,Operations,Curitiba
+EMP1400,Finance,São Paulo
+EMP1401,IT,Curitiba
+EMP1402,Sales,São Paulo
+EMP1403,HR,Curitiba
+EMP1404,Logistics,São Paulo
+EMP1405,Logistics,São Paulo
+EMP1406,Operations,São Paulo
+EMP1407,Sales,Recife
+EMP1408,Finance,Rio de Janeiro
+EMP1409,Operations,Recife
+EMP1410,Sales,Rio de Janeiro
+EMP1411,Marketing,Curitiba
+EMP1412,Sales,São Paulo
+EMP1413,Logistics,São Paulo
+EMP1414,Operations,São Paulo
+EMP1415,HR,São Paulo
+EMP1416,Operations,Recife
+EMP1417,Operations,Remote
+EMP1418,Logistics,São Paulo
+EMP1419,HR,São Paulo
+EMP1420,IT,São Paulo
+EMP1421,Legal,São Paulo
+EMP1422,Logistics,São Paulo
+EMP1423,Logistics,Remote
+EMP1424,Logistics,Recife
+EMP1425,Sales,São Paulo
+EMP1426,Operations,Curitiba
+EMP1427,Finance,São Paulo
+EMP1428,HR,Rio de Janeiro
+EMP1429,IT,Rio de Janeiro
+EMP1430,HR,São Paulo
+EMP1431,Procurement,Curitiba
+EMP1432,Operations,São Paulo
+EMP1433,Sales,Curitiba
+EMP1434,Procurement,São Paulo
+EMP1435,Finance,São Paulo
+EMP1436,Logistics,Remote
+EMP1437,Logistics,São Paulo
+EMP1438,Legal,São Paulo
+EMP1439,Sales,São Paulo
+EMP1440,Finance,Remote
+EMP1441,Marketing,Rio de Janeiro
+EMP1442,Sales,São Paulo
+EMP1443,HR,Remote
+EMP1444,Logistics,São Paulo
+EMP1445,IT,São Paulo
+EMP1446,Finance,Remote
+EMP1447,HR,Curitiba
+EMP1448,Logistics,Recife
+EMP1449,IT,Rio de Janeiro
+EMP1450,Logistics,Remote
+EMP1451,Finance,Rio de Janeiro
+EMP1452,Logistics,São Paulo
+EMP1453,Operations,Remote
+EMP1454,Operations,São Paulo
+EMP1455,Finance,Remote
+EMP1456,Sales,Curitiba
+EMP1457,Logistics,São Paulo
+EMP1458,Logistics,São Paulo
+EMP1459,Marketing,São Paulo
+EMP1460,Sales,Recife
+EMP1461,Operations,São Paulo
+EMP1462,HR,Rio de Janeiro
+EMP1463,HR,São Paulo
+EMP1464,HR,São Paulo
+EMP1465,Operations,São Paulo
+EMP1466,Logistics,Curitiba
+EMP1467,Operations,Curitiba
+EMP1468,Sales,São Paulo
+EMP1469,Finance,Rio de Janeiro
+EMP1470,Operations,São Paulo
+EMP1471,HR,São Paulo
+EMP1472,Logistics,São Paulo
+EMP1473,Logistics,Remote
+EMP1474,Marketing,São Paulo
+EMP1475,Logistics,Rio de Janeiro
+EMP1476,Marketing,Rio de Janeiro
+EMP1477,Marketing,Recife
+EMP1478,Logistics,Rio de Janeiro
+EMP1479,HR,São Paulo
+EMP1480,IT,Rio de Janeiro
+EMP1481,Logistics,São Paulo
+EMP1482,Marketing,Curitiba
+EMP1483,HR,Remote
+EMP1484,Sales,São Paulo
+EMP1485,Operations,São Paulo
+EMP1486,Marketing,Rio de Janeiro
+EMP1487,Finance,São Paulo
+EMP1488,Logistics,Remote
+EMP1489,Procurement,Remote
+EMP1490,Logistics,Remote
+EMP1491,Marketing,Rio de Janeiro
+EMP1492,Operations,São Paulo
+EMP1493,Sales,Remote
+EMP1494,Operations,Remote
+EMP1495,Finance,São Paulo
+EMP1496,Operations,Remote
+EMP1497,Logistics,Remote
+EMP1498,Sales,Curitiba
+EMP1499,Sales,São Paulo
+EMP1500,Logistics,São Paulo
+EMP1501,IT,São Paulo
+EMP1502,Operations,São Paulo
+EMP1503,Finance,São Paulo
+EMP1504,Finance,Recife
+EMP1505,Sales,São Paulo
+EMP1506,Logistics,Remote
+EMP1507,Logistics,Rio de Janeiro
+EMP1508,Marketing,Recife
+EMP1509,Operations,Remote
+EMP1510,Marketing,São Paulo
+EMP1511,Marketing,Curitiba
+EMP1512,Finance,São Paulo
+EMP1513,Legal,São Paulo
+EMP1514,Legal,Remote
+EMP1515,Logistics,São Paulo
+EMP1516,Logistics,São Paulo
+EMP1517,Sales,São Paulo
+EMP1518,IT,São Paulo
+EMP1519,Finance,Recife
+EMP1520,Legal,Recife
+EMP1521,Logistics,São Paulo
+EMP1522,Operations,São Paulo
+EMP1523,Marketing,São Paulo
+EMP1524,Marketing,São Paulo
+EMP1525,HR,Curitiba
+EMP1526,Operations,São Paulo
+EMP1527,Sales,Rio de Janeiro
+EMP1528,IT,São Paulo
+EMP1529,Finance,Rio de Janeiro
+EMP1530,HR,Rio de Janeiro
+EMP1531,Marketing,São Paulo
+EMP1532,Logistics,Rio de Janeiro
+EMP1533,Procurement,Rio de Janeiro
+EMP1534,Sales,São Paulo
+EMP1535,Procurement,São Paulo
+EMP1536,Sales,São Paulo
+EMP1537,Operations,Curitiba
+EMP1538,Marketing,São Paulo
+EMP1539,Logistics,Recife
+EMP1540,HR,Curitiba
+EMP1541,Operations,Curitiba
+EMP1542,Sales,São Paulo
+EMP1543,Marketing,São Paulo
+EMP1544,Marketing,Remote
+EMP1545,Finance,Curitiba
+EMP1546,Finance,Remote
+EMP1547,Logistics,São Paulo
+EMP1548,Finance,São Paulo
+EMP1549,Logistics,São Paulo
+EMP1550,Logistics,Remote
+EMP1551,Sales,São Paulo
+EMP1552,Logistics,São Paulo
+EMP1553,Operations,São Paulo
+EMP1554,Finance,São Paulo
+EMP1555,HR,Recife
+EMP1556,Logistics,Rio de Janeiro
+EMP1557,IT,São Paulo
+EMP1558,Sales,Remote
+EMP1559,Operations,Rio de Janeiro
+EMP1560,Operations,Recife
+EMP1561,Legal,Recife
+EMP1562,Operations,Remote
+EMP1563,Procurement,Remote
+EMP1564,Finance,São Paulo
+EMP1565,Logistics,São Paulo
+EMP1566,Legal,Curitiba
+EMP1567,Logistics,Curitiba
+EMP1568,Sales,Recife
+EMP1569,Operations,Remote
+EMP1570,Finance,São Paulo
+EMP1571,Operations,Recife
+EMP1572,Sales,Rio de Janeiro
+EMP1573,Sales,Curitiba
+EMP1574,Legal,Remote
+EMP1575,HR,São Paulo
+EMP1576,Finance,São Paulo
+EMP1577,Procurement,São Paulo
+EMP1578,Logistics,São Paulo
+EMP1579,Operations,Recife
+EMP1580,Logistics,Remote
+EMP1581,Legal,São Paulo
+EMP1582,Operations,São Paulo
+EMP1583,Logistics,São Paulo
+EMP1584,Sales,São Paulo
+EMP1585,Sales,São Paulo
+EMP1586,Logistics,Rio de Janeiro
+EMP1587,Sales,Remote
+EMP1588,Logistics,São Paulo
+EMP1589,Finance,Rio de Janeiro
+EMP1590,Finance,São Paulo
+EMP1591,HR,Remote
+EMP1592,Sales,São Paulo
+EMP1593,Operations,São Paulo
+EMP1594,Logistics,São Paulo
+EMP1595,Logistics,Recife
+EMP1596,Operations,São Paulo
+EMP1597,Procurement,Rio de Janeiro
+EMP1598,Logistics,São Paulo
+EMP1599,Sales,Rio de Janeiro
+EMP1600,HR,Recife
+EMP1601,Sales,Remote
+EMP1602,Logistics,Remote
+EMP1603,Sales,São Paulo
+EMP1604,Sales,Rio de Janeiro
+EMP1605,Operations,Remote
+EMP1606,Marketing,Rio de Janeiro
+EMP1607,Logistics,São Paulo
+EMP1608,Sales,Rio de Janeiro
+EMP1609,Logistics,São Paulo
+EMP1610,Logistics,Recife
+EMP1611,Logistics,São Paulo
+EMP1612,Logistics,São Paulo
+EMP1613,Finance,São Paulo
+EMP1614,Logistics,São Paulo
+EMP1615,Finance,São Paulo
+EMP1616,Sales,Remote
+EMP1617,Logistics,São Paulo
+EMP1618,HR,Remote
+EMP1619,Operations,São Paulo
+EMP1620,IT,Curitiba
+EMP1621,Sales,Rio de Janeiro
+EMP1622,Operations,Remote
+EMP1623,Sales,São Paulo
+EMP1624,HR,São Paulo
+EMP1625,HR,Rio de Janeiro
+EMP1626,Operations,Curitiba
+EMP1627,HR,Curitiba
+EMP1628,Sales,São Paulo
+EMP1629,Finance,São Paulo
+EMP1630,Logistics,São Paulo
+EMP1631,Finance,São Paulo
+EMP1632,Logistics,Curitiba
+EMP1633,Operations,São Paulo
+EMP1634,Operations,São Paulo
+EMP1635,Finance,Recife
+EMP1636,Logistics,Rio de Janeiro
+EMP1637,Operations,São Paulo
+EMP1638,Finance,São Paulo
+EMP1639,Marketing,Remote
+EMP1640,Logistics,São Paulo
+EMP1641,Operations,São Paulo
+EMP1642,Finance,São Paulo
+EMP1643,Logistics,São Paulo
+EMP1644,Logistics,São Paulo
+EMP1645,Logistics,Remote
+EMP1646,Operations,Rio de Janeiro
+EMP1647,Logistics,São Paulo
+EMP1648,Finance,Recife
+EMP1649,Finance,Rio de Janeiro
+EMP1650,Legal,São Paulo
+EMP1651,Marketing,São Paulo
+EMP1652,HR,São Paulo
+EMP1653,Sales,Curitiba
+EMP1654,IT,São Paulo
+EMP1655,HR,São Paulo
+EMP1656,Logistics,São Paulo
+EMP1657,Logistics,São Paulo
+EMP1658,Logistics,Rio de Janeiro
+EMP1659,Marketing,São Paulo
+EMP1660,Finance,Recife
+EMP1661,Operations,Recife
+EMP1662,HR,Remote
+EMP1663,Operations,Curitiba
+EMP1664,Operations,São Paulo
+EMP1665,Marketing,Recife
+EMP1666,HR,Rio de Janeiro
+EMP1667,IT,São Paulo
+EMP1668,Finance,São Paulo
+EMP1669,Sales,Curitiba
+EMP1670,Sales,São Paulo
+EMP1671,Logistics,São Paulo
+EMP1672,Operations,Remote
+EMP1673,Operations,Remote
+EMP1674,Logistics,Rio de Janeiro
+EMP1675,Legal,São Paulo
+EMP1676,Procurement,São Paulo
+EMP1677,Finance,Remote
+EMP1678,Finance,São Paulo
+EMP1679,Finance,São Paulo
+EMP1680,Sales,São Paulo
+EMP1681,Marketing,São Paulo
+EMP1682,Logistics,Remote
+EMP1683,HR,Curitiba
+EMP1684,Finance,São Paulo
+EMP1685,Operations,São Paulo
+EMP1686,Sales,Curitiba
+EMP1687,Operations,Curitiba
+EMP1688,Procurement,São Paulo
+EMP1689,Logistics,Remote
+EMP1690,Operations,São Paulo
+EMP1691,Operations,Rio de Janeiro
+EMP1692,Logistics,Remote
+EMP1693,Finance,São Paulo
+EMP1694,Sales,São Paulo
+EMP1695,Operations,São Paulo
+EMP1696,Finance,Recife
+EMP1697,Marketing,São Paulo
+EMP1698,Operations,São Paulo
+EMP1699,Logistics,Remote
+EMP1700,Operations,Curitiba
+EMP1701,Logistics,Curitiba
+EMP1702,Finance,São Paulo
+EMP1703,Operations,São Paulo
+EMP1704,IT,São Paulo
+EMP1705,Finance,São Paulo
+EMP1706,Procurement,Recife
+EMP1707,Logistics,Rio de Janeiro
+EMP1708,HR,Rio de Janeiro
+EMP1709,Finance,Rio de Janeiro
+EMP1710,Operations,São Paulo
+EMP1711,Sales,São Paulo
+EMP1712,Finance,São Paulo
+EMP1713,Logistics,Rio de Janeiro
+EMP1714,IT,São Paulo
+EMP1715,Legal,São Paulo
+EMP1716,Finance,Curitiba
+EMP1717,Logistics,Remote
+EMP1718,Marketing,Curitiba
+EMP1719,Finance,Rio de Janeiro
+EMP1720,Logistics,Remote
+EMP1721,Procurement,Curitiba
+EMP1722,Operations,Rio de Janeiro
+EMP1723,Sales,São Paulo
+EMP1724,Sales,Rio de Janeiro
+EMP1725,Operations,Rio de Janeiro
+EMP1726,Logistics,Remote
+EMP1727,Logistics,São Paulo
+EMP1728,Sales,Rio de Janeiro
+EMP1729,HR,São Paulo
+EMP1730,Marketing,Rio de Janeiro
+EMP1731,Operations,São Paulo
+EMP1732,Logistics,São Paulo
+EMP1733,HR,Rio de Janeiro
+EMP1734,Logistics,São Paulo
+EMP1735,Logistics,Rio de Janeiro
+EMP1736,Sales,São Paulo
+EMP1737,HR,Rio de Janeiro
+EMP1738,Operations,São Paulo
+EMP1739,Operations,São Paulo
+EMP1740,Sales,Recife
+EMP1741,Sales,São Paulo
+EMP1742,Operations,Remote
+EMP1743,Procurement,Rio de Janeiro
+EMP1744,Operations,Rio de Janeiro
+EMP1745,Marketing,São Paulo
+EMP1746,HR,São Paulo
+EMP1747,Logistics,Remote
+EMP1748,IT,Rio de Janeiro
+EMP1749,Logistics,Rio de Janeiro
+EMP1750,Finance,Recife

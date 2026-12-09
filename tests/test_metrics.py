@@ -63,3 +63,53 @@ def test_every_text_has_all_languages():
     for kind, values in VALUES.items():
         for value, entry in values.items():
             assert set(LANGUAGES) <= set(entry), (kind, value)
+
+
+# --------------------------------------------------------------------------- #
+# Hardware inventory
+# --------------------------------------------------------------------------- #
+from data.generate_inventory import build as build_inventory  # noqa: E402
+from src import inventory as iv  # noqa: E402
+
+
+@pytest.fixture(scope="module")
+def inv_data(tmp_path_factory):
+    raw = generate(seed=42)
+    emp, inv, tickets = build_inventory(raw)
+    folder = tmp_path_factory.mktemp("inv")
+    inv.to_csv(folder / "inventory.csv", index=False)
+    tickets["csat_score"] = tickets["csat_score"].astype("Int64")
+    tickets.to_csv(folder / "tickets.csv", index=False)
+    return raw, m.load_data(folder / "tickets.csv"), iv.load_inventory(folder / "inventory.csv")
+
+
+def test_inventory_does_not_change_ticket_columns(inv_data):
+    raw, tickets, _ = inv_data
+    pd.testing.assert_series_equal(raw["category"], tickets["category"], check_names=False)
+    assert tickets["sla_resolution_breached"].sum() == raw["sla_resolution_breached"].sum()
+
+
+def test_every_ticket_points_to_a_device_in_use_at_that_time(inv_data):
+    _, tickets, inv = inv_data
+    assert tickets["asset_id"].notna().all()
+    j = tickets.merge(inv, on="asset_id", how="left")
+    assert (j["purchase_date"] <= j["opened_at"]).all()
+    assert (j["retired_date"].isna() | (j["retired_date"] > j["opened_at"])).all()
+
+
+def test_hardware_tickets_grow_with_age(inv_data):
+    _, tickets, inv = inv_data
+    rates = iv.rate_by_age(tickets, inv)["rate_per_100"].to_numpy()
+    assert rates[-1] > 3 * rates[:3].mean()
+
+
+def test_inventory_findings(inv_data):
+    _, tickets, inv = inv_data
+    f = iv.inventory_findings(tickets, inv)
+    assert f["worst_model"]["model"] == "Dell Latitude 5420"
+    assert f["win10"]["devices"] > 0
+    plan = iv.refresh_plan(tickets, inv)
+    assert set(plan["action"]) <= {"replace_now", "next_12m", "keep"}
+    now = plan[plan["action"] == "replace_now"]
+    assert f["refresh"]["budget"] == now["replacement_cost_brl"].sum()
+    assert (now["warranty_state"] == "expired").all()

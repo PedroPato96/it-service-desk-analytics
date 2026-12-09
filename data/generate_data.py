@@ -264,6 +264,11 @@ def main() -> None:
     df["csat_score"] = df["csat_score"].astype("Int64")
     df.to_csv(args.out, index=False)
     print(f"{len(df):,} tickets written to {args.out}")
+    if args.out.resolve() == (Path(__file__).parent / "tickets.csv").resolve():
+        from generate_inventory import main as build_inventory  # adds requester/device to tickets
+        import sys
+        sys.argv = sys.argv[:1]
+        build_inventory()
 
 
 if __name__ == "__main__":

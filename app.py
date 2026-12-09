@@ -14,6 +14,7 @@ import plotly.graph_objects as go
 import streamlit as st
 from plotly.subplots import make_subplots
 
+from src import inventory as iv
 from src import metrics as m
 from src import ui
 from src.i18n import LANGUAGES, WEEKDAY_NAMES, WEEKDAY_SHORT, fmt_date, fmt_month, t, tv
@@ -26,11 +27,17 @@ SLA_TARGET = 85  # internal goal for resolution-SLA compliance (%)
 
 
 @st.cache_data(show_spinner=False)
-def get_data() -> pd.DataFrame:
+def get_data(mtime: float) -> pd.DataFrame:  # mtime in the key: reload when the CSV changes
     return m.load_data()
 
 
-df_all = get_data()
+@st.cache_data(show_spinner=False)
+def get_inventory(mtime: float) -> pd.DataFrame:
+    return iv.load_inventory()
+
+
+df_all = get_data(m.DATA_PATH.stat().st_mtime)
+inv_all = get_inventory((iv.DATA_DIR / "inventory.csv").stat().st_mtime)
 
 # --------------------------------------------------------------------------- #
 # Sidebar
@@ -119,7 +126,8 @@ if df.empty:
     st.stop()
 
 tabs = st.tabs([t(k, lang) for k in
-                ("tab_overview", "tab_sla", "tab_demand", "tab_team", "tab_csat", "tab_insights", "tab_data")])
+                ("tab_overview", "tab_sla", "tab_demand", "tab_team", "tab_inventory", "tab_csat", "tab_insights",
+                 "tab_data")])
 
 # --------------------------------------------------------------------------- #
 # 1. Overview
@@ -315,9 +323,116 @@ with tabs[3]:
           amber_above={t("col_load", lang): 1.25})
 
 # --------------------------------------------------------------------------- #
-# 5. Satisfaction
+# 5. Inventory
 # --------------------------------------------------------------------------- #
 with tabs[4]:
+    html(f'<p class="sec-note" style="margin-top:1rem">{t("inv_intro", lang)}</p>')
+    plan = iv.refresh_plan(df_all, inv_all)
+    ik = iv.inventory_kpis(plan)
+    yrs = t("years_short", lang)
+    html(ui.board([
+        ui.kpi_cell(t("inv_active", lang), ui.num(ik.active_devices, 0, lang)),
+        ui.kpi_cell(t("inv_avg_age", lang), ui.num(ik.avg_age, 1, lang), yrs),
+        ui.kpi_cell(t("inv_oow", lang), ui.num(ik.out_of_warranty_pct, 1, lang), "%",
+                    status="bad" if ik.out_of_warranty_pct > 40 else "warn"),
+        ui.kpi_cell(t("inv_old4", lang), ui.num(ik.older_than_4, 0, lang)),
+        ui.kpi_cell(t("inv_win10", lang), ui.num(ik.win10_active, 0, lang), status="bad" if ik.win10_active else "ok"),
+        ui.kpi_cell(t("inv_replace_now", lang), ui.num(ik.replace_now, 0, lang), status="bad"),
+        ui.kpi_cell(t("inv_budget_now", lang), ui.money(ik.replace_now_budget, lang)),
+        ui.kpi_cell(t("inv_next", lang), ui.num(ik.next_12m, 0, lang), status="warn"),
+        ui.kpi_cell(t("inv_budget_next", lang), ui.money(ik.next_12m_budget, lang)),
+        ui.kpi_cell(t("inv_hw_tickets", lang), ui.num(int((df_all["category"] == "Hardware").sum()), 0, lang)),
+    ]))
+    html(f'<div class="board-note">{t("inv_board_note", lang)}</div>')
+
+    fi = iv.inventory_findings(df_all, inv_all)
+    rows = [
+        ("high", t("sev_high", lang), t("ins_worst_model", lang, model=fi["worst_model"]["model"],
+                                        rate=fi["worst_model"]["rate"], multiple=fi["worst_model"]["multiple"],
+                                        peer=fi["worst_model"]["peer"], peer_rate=fi["worst_model"]["peer_rate"],
+                                        active=fi["worst_model"]["active"])),
+        ("high", t("sev_high", lang), t("ins_win10", lang, devices=fi["win10"]["devices"], days=fi["win10"]["days"])),
+        ("medium", t("sev_medium", lang), t("ins_age_effect", lang, multiple=fi["age_effect"]["multiple"],
+                                            old=fi["age_effect"]["old_rate"], young=fi["age_effect"]["young_rate"])),
+        ("medium", t("sev_medium", lang), t("ins_refresh", lang, now=fi["refresh"]["now"],
+                                            budget=ui.money(fi["refresh"]["budget"], lang),
+                                            next=fi["refresh"]["next"],
+                                            next_budget=ui.money(fi["refresh"]["next_budget"], lang))),
+    ]
+    section("inv_findings")
+    html(ui.findings_log([(sev, lab, ui.localize_numbers(txt, lang) if "R$" not in txt else txt)
+                          for sev, lab, txt in rows]))
+
+    left, right = st.columns(2, gap="large")
+    with left:
+        section("inv_age_title", "inv_age_note")
+        ra = iv.rate_by_age(df_all, inv_all)
+        top = ra["rate_per_100"].max()
+        fig = go.Figure(go.Bar(
+            x=ra["age_band"], y=ra["rate_per_100"],
+            marker_color=[ui.RED if v == top else (ui.AMBER if v > 30 else ui.STEEL) for v in ra["rate_per_100"]],
+            text=[ui.num(v, 0, lang) for v in ra["rate_per_100"]], textposition="outside",
+            textfont=dict(color=ui.TEXT),
+            customdata=ra[["hw_tickets", "device_years"]].to_numpy(),
+            hovertemplate="%{x}<br>%{y:.1f}<br>%{customdata[0]:.0f} / %{customdata[1]:.0f}<extra></extra>"))
+        fig.update_layout(xaxis_title=t("inv_age_axis", lang), yaxis_title=t("inv_rate_axis", lang), bargap=0.3,
+                          yaxis_range=[0, top * 1.18])
+        chart(fig, 380)
+    with right:
+        section("inv_model_title", "inv_model_note")
+        rm = iv.rate_by_model(df_all, inv_all).sort_values("rate_per_100")
+        fig = go.Figure(go.Bar(
+            x=rm["rate_per_100"], y=rm["model"], orientation="h",
+            marker_color=[ui.RED if v >= 2 else (ui.AMBER if v >= 1.4 else ui.STEEL) for v in rm["vs_fleet"]],
+            text=[f"{ui.num(r, 0, lang)}  ({ui.num(a, 0, lang)})" for r, a in zip(rm["rate_per_100"], rm["active_devices"])],
+            textposition="outside", textfont=dict(color=ui.MUTED, size=11)))
+        fig.update_layout(xaxis_title=t("inv_rate_axis", lang), bargap=0.3,
+                          xaxis_range=[0, rm["rate_per_100"].max() * 1.3])
+        chart(fig, 420)
+
+    left, right = st.columns(2, gap="large")
+    with left:
+        section("inv_fleet_title", "inv_fleet_note")
+        fy = iv.fleet_by_year(inv_all)
+        fig = go.Figure()
+        for plat, col in (("Windows", ui.STEEL), ("macOS", "#A98BD9")):
+            if plat in fy:
+                fig.add_bar(x=fy.index.astype(str), y=fy[plat], name=plat, marker_color=col)
+        fig.update_layout(barmode="stack", bargap=0.3, yaxis_title=t("devices", lang), xaxis_type="category")
+        chart(fig, 340)
+    with right:
+        section("inv_warranty_title")
+        wc = iv.warranty_calendar(inv_all)
+        fig = go.Figure(go.Bar(x=[fmt_month(x, lang) for x in wc["month"]], y=wc["devices"], marker_color=ui.AMBER))
+        fig.update_layout(yaxis_title=t("devices", lang), bargap=0.3)
+        chart(fig, 340)
+
+    section("inv_plan_title", "inv_plan_note")
+    show = plan[["asset_id", "model", "os_version", "department", "age_years", "warranty_state", "hw_tickets_12m",
+                 "priority_score", "action", "replacement_cost_brl"]].copy()
+    show["warranty_state"] = show["warranty_state"].map(lambda v: tv("warranty", v, lang))
+    show["action"] = show["action"].map(lambda v: tv("action", v, lang))
+    show["department"] = show["department"].map(lambda v: tv("department", v, lang))
+    show = show.rename(columns={
+        "asset_id": t("col_asset", lang), "model": t("col_model", lang), "os_version": t("col_os", lang),
+        "department": t("col_dept", lang), "age_years": t("col_age", lang), "warranty_state": t("col_warranty", lang),
+        "hw_tickets_12m": t("col_hw12", lang), "priority_score": t("col_score", lang), "action": t("col_action", lang),
+        "replacement_cost_brl": t("col_cost", lang)})
+    action_col = t("col_action", lang)
+    colors = {tv("action", "replace_now", lang): ui.RED, tv("action", "next_12m", lang): ui.AMBER,
+              tv("action", "keep", lang): ui.GREEN}
+    fmt = {c: "{:,.1f}" for c in show.select_dtypes("number").columns}
+    fmt.update({t("col_hw12", lang): "{:,.0f}", t("col_cost", lang): "{:,.0f}"})
+    sty = (show.head(300).style.format(fmt, na_rep="–", **DEC)
+           .map(lambda v: f"color: {colors.get(v, ui.TEXT)}; font-weight: 600", subset=[action_col]))
+    st.dataframe(sty, hide_index=True, use_container_width=True, height=420)
+    st.download_button(t("download_plan", lang), plan.to_csv(index=False).encode("utf-8"),
+                       file_name="refresh_plan.csv", mime="text/csv", key="dl_plan")
+
+# --------------------------------------------------------------------------- #
+# 6. Satisfaction
+# --------------------------------------------------------------------------- #
+with tabs[5]:
     k = m.kpis(df)
     c1, c2 = st.columns(2, gap="large")
     with c1:
@@ -350,9 +465,9 @@ with tabs[4]:
     chart(fig, 300)
 
 # --------------------------------------------------------------------------- #
-# 6. Insights
+# 7. Insights
 # --------------------------------------------------------------------------- #
-with tabs[5]:
+with tabs[6]:
     section("findings", "insights_intro")
     f = m.key_findings(df)
     if not f:
@@ -402,9 +517,9 @@ with tabs[5]:
         st.markdown(t("methodology_body", lang))
 
 # --------------------------------------------------------------------------- #
-# 7. Data
+# 8. Data
 # --------------------------------------------------------------------------- #
-with tabs[6]:
+with tabs[7]:
     raw_cols = [c for c in df_all.columns if c not in
                 ("response_h", "resolution_h", "is_open", "month", "weekday", "hour", "fcr")]
     section("data_preview")

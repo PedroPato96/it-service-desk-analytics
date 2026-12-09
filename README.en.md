@@ -2,12 +2,13 @@
 
 [Português](README.md) | **English** | [日本語](README.ja.md)
 
-An interactive dashboard and performance analysis of an IT service desk: SLA, backlog, demand, team workload and user satisfaction, in a Streamlit app available in **three languages (PT / EN / JA)**.
+An interactive dashboard and performance analysis of an IT service desk: SLA, backlog, demand, team workload, user satisfaction and a hardware inventory with a refresh plan, in a Streamlit app available in **three languages (PT / EN / JA)**.
 
 > Portfolio project built after completing the **Data Analysis with AI** track at [Asimov Academy](https://asimov.academy) (Dec 2026).
 
-<!-- After running the app, save a screenshot to docs/dashboard.png and uncomment the line below -->
-<!-- ![Dashboard](docs/dashboard.png) -->
+![Dashboard overview](docs/overview.jpg)
+
+![Inventory tab](docs/inventory.jpg)
 
 ---
 
@@ -20,6 +21,7 @@ An interactive dashboard and performance analysis of an IT service desk: SLA, ba
 3. When does demand arrive, and does staffing keep up?
 4. Is the workload fairly distributed among agents?
 5. What affects user satisfaction the most?
+6. Which devices should be replaced first, and what will it cost?
 
 ## Key results (full dataset, Jan 2025 – Nov 2026)
 
@@ -42,7 +44,14 @@ An interactive dashboard and performance analysis of an IT service desk: SLA, ba
 6. **Monday concentrates demand**, 24% above other weekdays, with peaks at 9–11 am and 2–4 pm.
 7. **Chat is the fastest channel** at first level (5.5 h median vs. 8.5 h for the portal).
 
-**Recommendations:** an ERP knowledge base for N1 and a single owner per ticket, extra staff on Mondays, tracking a per-agent load index, earlier capacity planning, and promoting chat for simple requests.
+**Hardware inventory (1,860 active devices):**
+
+8. **Old hardware breaks more.** Devices 5 years or older generate 5.8× more hardware tickets than those up to 3 years old (81 vs. 14 per 100 device-years).
+9. **A defective model.** The Dell Latitude 5420 has 2.5× the fleet average in hardware tickets. The ThinkPad T14 Gen 2, the same age, has a third of that: the problem is the model. 216 are still in use.
+10. **Unsupported Windows 10.** 132 devices still run Windows 10, more than a year after end of support (Oct 14, 2025).
+11. **Refresh plan.** 305 devices to replace now (R$ 2.34M) and 598 within 12 months (R$ 4.81M), with a prioritized list to download.
+
+**Recommendations:** an ERP knowledge base for N1 and a single owner per ticket, extra staff on Mondays, tracking a per-agent load index, earlier capacity planning, promoting chat for simple requests, replacing the Latitude 5420 first, and moving the remaining Windows 10 machines right away.
 
 > The **Insights** tab is **computed automatically** from the filters. Change the period or category and the text updates.
 
@@ -54,6 +63,7 @@ An interactive dashboard and performance analysis of an IT service desk: SLA, ba
 | SLA | Compliance by priority and category, resolution-time distribution |
 | Demand | Weekday × hour heatmap, volume by category, channel, department and site |
 | Team | Load per agent, load index, individual SLA and CSAT |
+| Inventory | Fleet age and warranty, hardware tickets by age and model, Windows 10, refresh plan with cost |
 | Satisfaction | Score distribution, what drags CSAT down, monthly trend |
 | Insights | Automatic findings, recommendations and methodology |
 | Data | Filtered data preview and CSV download |
@@ -82,10 +92,14 @@ Filters: period, category, priority, team and channel. Language: selector at the
 it-service-desk-analytics/
 ├── app.py                  # Streamlit dashboard
 ├── data/
-│   ├── generate_data.py    # Synthetic data generator (fixed seed)
+│   ├── generate_data.py    # Synthetic ticket generator (fixed seed)
+│   ├── generate_inventory.py  # Inventory generator and ticket → device link
+│   ├── inventory.csv       # 2,315 devices (including retired ones)
+│   ├── employees.csv       # 1,750 employees
 │   └── tickets.csv         # 11,149 generated tickets
 ├── src/
 │   ├── metrics.py          # KPIs and aggregations (pure pandas)
+│   ├── inventory.py        # Inventory metrics and refresh plan
 │   ├── ui.py               # Theme, CSS and UI components
 │   └── i18n.py             # PT / EN / JA translations
 ├── tests/
@@ -96,7 +110,7 @@ it-service-desk-analytics/
 
 ## How to run
 
-**Windows (shortcut):** double-click `rodar_dashboard.bat`. It creates the environment, installs dependencies and opens the dashboard. To push changes to GitHub, use `publicar_github.bat`.
+**Windows (shortcut):** double-click `rodar_dashboard.bat`. It creates the environment, installs dependencies and opens the dashboard.
 
 **Manual:**
 
@@ -109,7 +123,7 @@ pip install -r requirements.txt
 
 streamlit run app.py          # opens the dashboard at http://localhost:8501
 pytest                        # runs the tests
-python data/generate_data.py  # (optional) regenerates the data
+python data/generate_data.py  # (optional) regenerates tickets and inventory
 ```
 
 ## Data dictionary
@@ -127,6 +141,12 @@ python data/generate_data.py  # (optional) regenerates the data
 | `escalated` / `reassignment_count` / `reopened` | Escalation, number of reassignments, reopening |
 | `sla_*_target_h` / `sla_*_breached` | SLA targets (h) and breach flag |
 | `csat_score` | Satisfaction score 1–5 (empty = no answer) |
+
+Columns linking a ticket to the inventory: `requester_id` (employee) and `asset_id` (device in use when the ticket was opened).
+
+**Inventory (`inventory.csv`):** `asset_id`, `asset_type` (Laptop/Desktop), `platform`, `manufacturer`, `model`, `os_version`, `status` (In use, In stock, In repair, Retired), `purchase_date`, `warranty_end` (36 months), `retired_date`, `purchase_cost_brl`, `assigned_to`, `department`, `site`.
+
+**Refresh rule:** replace now what is out of warranty and, at 5+ years, has recurring tickets or is a high-risk model (more than twice the average ticket rate), or had 3+ hardware tickets in the last year. Cost uses the standard replacement model's price.
 
 **SLA targets:** P1 4 h, P2 8 h, P3 24 h, P4 72 h (resolution); P1 15 min, P2 1 h, P3 4 h, P4 8 h (first response).
 

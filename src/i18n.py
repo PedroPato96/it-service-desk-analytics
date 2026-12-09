@@ -303,6 +303,112 @@ TEXT: dict[str, dict[str, str]] = {
     },
 }
 
+INV_TEXT = {
+    "tab_inventory": {"pt": "Inventário", "en": "Inventory", "ja": "資産"},
+    "inv_intro": {
+        "pt": "Frota de notebooks e desktops na data da extração, cruzada com os chamados de hardware. Os filtros da barra lateral não se aplicam a esta aba.",
+        "en": "Laptop and desktop fleet at the snapshot date, matched with hardware tickets. Sidebar filters do not apply to this tab.",
+        "ja": "抽出日時点のノートPC・デスクトップの保有状況とハードウェア関連チケットの照合。サイドバーのフィルターはこのタブには適用されません。",
+    },
+    "inv_active": {"pt": "Equipamentos ativos", "en": "Active devices", "ja": "稼働中の端末"},
+    "inv_avg_age": {"pt": "Idade média", "en": "Average age", "ja": "平均使用年数"},
+    "inv_oow": {"pt": "Fora da garantia", "en": "Out of warranty", "ja": "保証切れ"},
+    "inv_old4": {"pt": "Com 4 anos ou mais", "en": "4 years or older", "ja": "使用4年以上"},
+    "inv_win10": {"pt": "Ainda no Windows 10", "en": "Still on Windows 10", "ja": "Windows 10のまま"},
+    "inv_replace_now": {"pt": "Trocar agora", "en": "Replace now", "ja": "即時交換"},
+    "inv_budget_now": {"pt": "Custo da troca imediata", "en": "Replace-now cost", "ja": "即時交換の費用"},
+    "inv_next": {"pt": "Trocar em 12 meses", "en": "Replace within 12 months", "ja": "12か月以内に交換"},
+    "inv_budget_next": {"pt": "Custo em 12 meses", "en": "12-month cost", "ja": "12か月以内の費用"},
+    "inv_hw_tickets": {"pt": "Chamados de hardware", "en": "Hardware tickets", "ja": "ハードウェア関連チケット"},
+    "download_plan": {"pt": "Baixar plano de renovação (CSV)", "en": "Download refresh plan (CSV)",
+                      "ja": "更新計画をダウンロード（CSV）"},
+    "years_short": {"pt": "anos", "en": "yrs", "ja": "年"},
+    "inv_board_note": {
+        "pt": "Trocar agora: fora da garantia e, com 5 anos ou mais, com chamados recorrentes ou modelo de risco; ou 3+ chamados de hardware no último ano. Custos em reais, pelo preço do modelo padrão de reposição.",
+        "en": "Replace now: out of warranty and, at 5+ years, with recurring tickets or a high-risk model; or 3+ hardware tickets in the last year. Costs in Brazilian reais (R$) at the standard replacement model's price.",
+        "ja": "即時交換：保証切れで、使用5年以上かつ故障が続く端末または高リスク機種、もしくは過去1年にハードウェア関連チケットが3件以上の端末。費用は標準後継機の価格（ブラジルレアル）で算出。",
+    },
+    "inv_age_title": {"pt": "Chamados de hardware pela idade do equipamento", "en": "Hardware tickets by device age",
+                      "ja": "端末の使用年数別ハードウェア関連チケット"},
+    "inv_age_note": {
+        "pt": "Chamados por 100 equipamentos-ano, pela idade do equipamento quando o chamado foi aberto. A taxa corrige o tamanho de cada faixa.",
+        "en": "Tickets per 100 device-years, by device age when the ticket was opened. The rate corrects for how many devices each band has.",
+        "ja": "起票時の端末使用年数別、100台・年あたりのチケット数。各区分の台数の違いを補正した値。",
+    },
+    "inv_age_axis": {"pt": "Idade do equipamento (anos)", "en": "Device age (years)", "ja": "使用年数（年）"},
+    "inv_rate_axis": {"pt": "Chamados por 100 equipamentos-ano", "en": "Tickets per 100 device-years",
+                      "ja": "100台・年あたりのチケット数"},
+    "inv_model_title": {"pt": "Chamados de hardware por modelo", "en": "Hardware tickets by model", "ja": "機種別ハードウェア関連チケット"},
+    "inv_model_note": {
+        "pt": "Por 100 equipamentos-ano. Em vermelho, modelos com mais que o dobro da média da frota.",
+        "en": "Per 100 device-years. Models with more than twice the fleet average are shown in red.",
+        "ja": "100台・年あたり。赤は全体平均の2倍を超える機種。",
+    },
+    "inv_fleet_title": {"pt": "Frota ativa por ano de compra", "en": "Active fleet by purchase year", "ja": "購入年別の稼働端末"},
+    "inv_fleet_note": {
+        "pt": "As compras de 2020 e 2021, feitas para o trabalho remoto, são hoje a parte mais antiga da frota.",
+        "en": "The 2020–2021 purchases made for remote work are now the oldest part of the fleet.",
+        "ja": "リモートワーク対応で購入した2020～2021年の端末が、現在最も古い層になっている。",
+    },
+    "inv_warranty_title": {"pt": "Garantias que vencem nos próximos 12 meses", "en": "Warranties ending in the next 12 months",
+                           "ja": "今後12か月で保証が切れる端末"},
+    "devices": {"pt": "Equipamentos", "en": "Devices", "ja": "台数"},
+    "inv_plan_title": {"pt": "Plano de renovação", "en": "Refresh plan", "ja": "更新計画"},
+    "inv_plan_note": {
+        "pt": "Equipamentos ativos por prioridade. Pontuação = idade + 1,5 × chamados de hardware em 12 meses + 2 × risco do modelo acima da média + 1 se estiver no Windows 10.",
+        "en": "Active devices by priority. Score = age + 1.5 × hardware tickets in 12 months + 2 × model risk above average + 1 if on Windows 10.",
+        "ja": "優先度順の稼働端末。スコア＝使用年数＋1.5×過去12か月のハードウェア関連チケット数＋2×機種リスク（平均超過分）＋Windows 10なら1。",
+    },
+    "inv_findings": {"pt": "Achados do inventário", "en": "Inventory findings", "ja": "資産に関する発見"},
+    "col_asset": {"pt": "Ativo", "en": "Asset", "ja": "資産番号"},
+    "col_model": {"pt": "Modelo", "en": "Model", "ja": "機種"},
+    "col_age": {"pt": "Idade (anos)", "en": "Age (yrs)", "ja": "使用年数"},
+    "col_warranty": {"pt": "Garantia", "en": "Warranty", "ja": "保証"},
+    "col_hw12": {"pt": "Chamados HW 12m", "en": "HW tickets 12m", "ja": "HWチケット(12か月)"},
+    "col_action": {"pt": "Ação", "en": "Action", "ja": "対応"},
+    "col_os": {"pt": "Sistema", "en": "OS", "ja": "OS"},
+    "col_dept": {"pt": "Departamento", "en": "Department", "ja": "部門"},
+    "col_cost": {"pt": "Reposição (R$)", "en": "Replacement (R$)", "ja": "後継機費用(R$)"},
+    "col_score": {"pt": "Pontuação", "en": "Score", "ja": "スコア"},
+    "col_active": {"pt": "Ativos", "en": "Active", "ja": "稼働台数"},
+    "col_rate": {"pt": "Chamados/100 eq.-ano", "en": "Tickets/100 dev-yrs", "ja": "100台・年あたり"},
+    "col_vs_fleet": {"pt": "× média", "en": "× average", "ja": "平均比"},
+    "ins_age_effect": {
+        "pt": "Equipamentos com **5 anos ou mais** geram **{multiple:.1f}×** mais chamados de hardware que os de até 3 anos ({old:.0f} contra {young:.0f} por 100 equipamentos-ano).",
+        "en": "Devices **5 years or older** generate **{multiple:.1f}×** more hardware tickets than those up to 3 years old ({old:.0f} vs. {young:.0f} per 100 device-years).",
+        "ja": "使用**5年以上**の端末は、3年以内の端末の**{multiple:.1f}倍**のハードウェア関連チケットを生んでいる（100台・年あたり{old:.0f}件対{young:.0f}件）。",
+    },
+    "ins_worst_model": {
+        "pt": "O **{model}** tem **{rate:.0f}** chamados de hardware por 100 equipamentos-ano, **{multiple:.1f}×** a média da frota. O {peer}, de idade parecida, tem {peer_rate:.0f}: o problema é do modelo, não só da idade. Ainda há {active} em uso.",
+        "en": "The **{model}** has **{rate:.0f}** hardware tickets per 100 device-years, **{multiple:.1f}×** the fleet average. The {peer}, of similar age, has {peer_rate:.0f}: the problem is the model, not just age. {active} are still in use.",
+        "ja": "**{model}**は100台・年あたり**{rate:.0f}**件で、全体平均の**{multiple:.1f}倍**。同年代の{peer}は{peer_rate:.0f}件であり、原因は年数だけでなく機種にある。現在も{active}台が稼働中。",
+    },
+    "ins_refresh": {
+        "pt": "**{now} equipamentos** devem ser trocados agora ({budget}) e outros {next} nos próximos 12 meses ({next_budget}).",
+        "en": "**{now} devices** should be replaced now ({budget}) and another {next} within 12 months ({next_budget}).",
+        "ja": "**{now}台**は即時交換が必要（{budget}）で、さらに{next}台が12か月以内に交換対象（{next_budget}）。",
+    },
+    "ins_win10": {
+        "pt": "**{devices} equipamentos** ainda rodam Windows 10, {days} dias depois do fim do suporte da Microsoft (14/10/2025). Sem atualizações de segurança.",
+        "en": "**{devices} devices** still run Windows 10, {days} days after Microsoft ended support (Oct 14, 2025). They no longer get security updates.",
+        "ja": "**{devices}台**がMicrosoftのサポート終了（2025年10月14日）から{days}日経った今もWindows 10で稼働しており、セキュリティ更新を受けられない。",
+    },
+}
+INV_VALUES = {
+    "action": {
+        "replace_now": {"pt": "Trocar agora", "en": "Replace now", "ja": "即時交換"},
+        "next_12m": {"pt": "Em 12 meses", "en": "Within 12 months", "ja": "12か月以内"},
+        "keep": {"pt": "Manter", "en": "Keep", "ja": "継続使用"},
+    },
+    "warranty": {
+        "expired": {"pt": "Vencida", "en": "Expired", "ja": "期限切れ"},
+        "expiring": {"pt": "Vence em 12 meses", "en": "Ends within 12 months", "ja": "12か月以内に終了"},
+        "covered": {"pt": "Coberta", "en": "Covered", "ja": "保証中"},
+    },
+}
+
+TEXT.update(INV_TEXT)
+
 # Values shown in charts / tables
 VALUES: dict[str, dict[str, dict[str, str]]] = {
     "category": {
@@ -397,3 +503,5 @@ def fmt_date(ts, lang: str) -> str:
     if lang == "pt":
         return ts.strftime("%d/%m/%Y")
     return f"{MONTHS['en'][ts.month - 1]} {ts.day}, {ts.year}"
+
+VALUES.update(INV_VALUES)
