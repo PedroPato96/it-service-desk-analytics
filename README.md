@@ -1,102 +1,102 @@
 # IT Service Desk Analytics
 
-**Português** | [English](README.en.md) | [日本語](README.ja.md)
+[Português](README.pt.md) | **English** | [日本語](README.ja.md)
 
-Dashboard interativo e análise de desempenho de um service desk de TI: SLA, backlog, demanda, carga da equipe e satisfação dos usuários. Tudo isso em um app Streamlit em **três idiomas (PT / EN / JA)**.
+An interactive dashboard and performance analysis of an IT service desk: SLA, backlog, demand, team workload and user satisfaction, in a Streamlit app available in **three languages (PT / EN / JA)**.
 
-> Projeto de portfólio desenvolvido ao concluir a trilha **Análise de Dados com IA** da [Asimov Academy](https://asimov.academy) (dez/2026).
+> Portfolio project built after completing the **Data Analysis with AI** track at [Asimov Academy](https://asimov.academy) (Dec 2026).
 
-<!-- Depois de rodar o app, salve um print em docs/dashboard.png e descomente a linha abaixo -->
+<!-- After running the app, save a screenshot to docs/dashboard.png and uncomment the line below -->
 <!-- ![Dashboard](docs/dashboard.png) -->
 
 ---
 
-## O problema
+## The problem
 
-A **Nimbus Logística S.A.** (empresa fictícia, ~1.800 funcionários, 5 unidades) recebe cerca de **480 chamados de TI por mês**. A gerência quer responder:
+**Nimbus Logística S.A.** (a fictional company, ~1,800 employees, 5 sites) receives about **480 IT tickets per month**. Management wants to know:
 
-1. Estamos cumprindo o SLA? Onde e quando não?
-2. Quais categorias e equipes são gargalos?
-3. Quando a demanda chega, e a escala acompanha?
-4. A carga está bem distribuída entre os analistas?
-5. O que mais afeta a satisfação do usuário?
+1. Are we meeting SLA? Where and when are we not?
+2. Which categories and teams are bottlenecks?
+3. When does demand arrive, and does staffing keep up?
+4. Is the workload fairly distributed among agents?
+5. What affects user satisfaction the most?
 
-## Principais resultados (base completa, jan/2025 – nov/2026)
+## Key results (full dataset, Jan 2025 – Nov 2026)
 
-| Indicador | Valor |
+| Metric | Value |
 |---|---|
-| Chamados analisados | **11.149** |
-| SLA de resolução | **79,2%** (meta interna: 85%) |
-| SLA de 1ª resposta | **91,2%** |
-| Tempo mediano de resolução | **9,8 h** |
-| Resolução no 1º nível (FCR) | **74,9%** |
-| CSAT médio | **4,05 / 5** |
+| Tickets analyzed | **11,149** |
+| Resolution SLA | **79.2%** (internal target: 85%) |
+| First-response SLA | **91.2%** |
+| Median resolution time | **9.8 h** |
+| First-level resolution (FCR) | **74.9%** |
+| Average CSAT | **4.05 / 5** |
 
-**Achados:**
+**Findings:**
 
-1. **ERP é o maior gargalo.** Só 35% dos chamados de ERP cumprem o SLA, contra 79% no geral. 56% são escalonados e cada um troca de mãos ~1,9 vez.
-2. **Incidente de rede em março/2026.** A semana de 09/03/2026 teve 60% mais chamados que uma semana típica, 46% deles de Rede (queda de VPN).
-3. **Crise de capacidade no 3º trimestre de 2026.** Após a saída de dois analistas em junho, o SLA caiu para 67% em agosto e o backlog médio quase dobrou. Com duas contratações em outubro, voltou a 85% em novembro.
-4. **Um analista sobrecarregado.** Um analista de Aplicações N2 recebe 1,5× a carga média da equipe e resolve mais devagar (mediana de 31 h contra 23 h da equipe).
-5. **SLA violado derruba a satisfação.** CSAT de 2,8 quando o SLA é violado contra 4,4 quando é cumprido. Reabertura tem impacto parecido (2,6 contra 4,1).
-6. **Segunda-feira concentra a demanda**, 24% acima dos outros dias úteis, com picos às 9h–11h e 14h–16h.
-7. **Chat é o canal mais rápido** no 1º nível (mediana de 5,5 h contra 8,5 h no portal).
+1. **ERP is the main bottleneck.** Only 35% of ERP tickets meet SLA, vs. 79% overall. 56% are escalated and each changes hands ~1.9 times.
+2. **Network incident in March 2026.** The week of Mar 9, 2026 had 60% more tickets than a typical week, 46% of them Network (VPN outage).
+3. **Capacity crisis in Q3 2026.** After two agents left in June, SLA fell to 67% in August and the average backlog nearly doubled. With two hires in October, it was back to 85% by November.
+4. **One overloaded agent.** An Applications N2 analyst handles 1.5× the team's average load and resolves more slowly (31 h median vs. 23 h for the team).
+5. **SLA breaches kill satisfaction.** CSAT is 2.8 when SLA is breached vs. 4.4 when met. Reopened tickets have a similar effect (2.6 vs. 4.1).
+6. **Monday concentrates demand**, 24% above other weekdays, with peaks at 9–11 am and 2–4 pm.
+7. **Chat is the fastest channel** at first level (5.5 h median vs. 8.5 h for the portal).
 
-**Recomendações:** base de conhecimento de ERP para o N1 e dono único por chamado, reforço de escala às segundas, monitoramento do índice de carga por analista, planejamento de capacidade antecipado e incentivo ao chat para demandas simples.
+**Recommendations:** an ERP knowledge base for N1 and a single owner per ticket, extra staff on Mondays, tracking a per-agent load index, earlier capacity planning, and promoting chat for simple requests.
 
-> Os insights da aba **Insights** são **calculados automaticamente** a partir dos filtros. Mude o período ou a categoria e o texto se atualiza.
+> The **Insights** tab is **computed automatically** from the filters. Change the period or category and the text updates.
 
-## O dashboard
+## The dashboard
 
-| Aba | O que mostra |
+| Tab | What it shows |
 |---|---|
-| Visão geral | 10 KPIs com variação vs. período anterior, volume mensal × SLA, backlog diário |
-| SLA | Cumprimento por prioridade e categoria, distribuição dos tempos de resolução |
-| Demanda | Mapa de calor dia × hora, volume por categoria, canal, departamento e unidade |
-| Equipe | Carga por analista, índice de carga, SLA e CSAT individuais |
-| Satisfação | Distribuição de notas, fatores que derrubam o CSAT, tendência mensal |
-| Insights | Achados automáticos, recomendações e metodologia |
-| Dados | Amostra dos dados filtrados e download em CSV |
+| Overview | 10 KPIs with change vs. previous period, monthly volume × SLA, daily backlog |
+| SLA | Compliance by priority and category, resolution-time distribution |
+| Demand | Weekday × hour heatmap, volume by category, channel, department and site |
+| Team | Load per agent, load index, individual SLA and CSAT |
+| Satisfaction | Score distribution, what drags CSAT down, monthly trend |
+| Insights | Automatic findings, recommendations and methodology |
+| Data | Filtered data preview and CSV download |
 
-Filtros: período, categoria, prioridade, equipe e canal. Idioma: seletor no topo da barra lateral.
+Filters: period, category, priority, team and channel. Language: selector at the top of the sidebar.
 
 ## Stack
 
-- **Python**, **pandas** e **NumPy**: geração de dados e métricas
-- **Streamlit**: aplicação web
-- **Plotly**: gráficos interativos
-- **pytest**: testes da camada de métricas
-- **Claude Code**: apoio no desenvolvimento
+- **Python**, **pandas** and **NumPy**: data generation and metrics
+- **Streamlit**: web app
+- **Plotly**: interactive charts
+- **pytest**: tests for the metrics layer
+- **Claude Code**: development support
 
-## Processo
+## Process
 
-1. **Desenho do cenário:** definição da empresa fictícia, das métricas de service desk (SLA, FCR, backlog, CSAT) e dos padrões a esconder nos dados.
-2. **Geração dos dados:** script reproduzível com sazonalidade, incidente, crise de capacidade e gargalos.
-3. **Exploração e métricas:** camada de métricas em pandas, separada da interface e coberta por testes.
-4. **Dashboard:** app Streamlit com filtros, tradução para três idiomas e insights gerados a partir dos dados.
-5. **Revisão:** conferência dos números, das definições de KPI e da coerência das recomendações.
+1. **Scenario design:** the fictional company, the service-desk metrics (SLA, FCR, backlog, CSAT) and the patterns to hide in the data.
+2. **Data generation:** a reproducible script with seasonality, an incident, a capacity crisis and bottlenecks.
+3. **Exploration and metrics:** a pandas metrics layer, separate from the UI and covered by tests.
+4. **Dashboard:** a Streamlit app with filters, three-language translation and data-driven insights.
+5. **Review:** checking the numbers, KPI definitions and whether the recommendations hold up.
 
-## Estrutura
+## Structure
 
 ```
 it-service-desk-analytics/
-├── app.py                  # Dashboard Streamlit
+├── app.py                  # Streamlit dashboard
 ├── data/
-│   ├── generate_data.py    # Gerador de dados sintéticos (seed fixa)
-│   └── tickets.csv         # 11.149 chamados gerados
+│   ├── generate_data.py    # Synthetic data generator (fixed seed)
+│   └── tickets.csv         # 11,149 generated tickets
 ├── src/
-│   ├── metrics.py          # KPIs e agregações (pandas puro)
-│   ├── ui.py               # Tema, CSS e componentes visuais
-│   └── i18n.py             # Traduções PT / EN / JA
+│   ├── metrics.py          # KPIs and aggregations (pure pandas)
+│   ├── ui.py               # Theme, CSS and UI components
+│   └── i18n.py             # PT / EN / JA translations
 ├── tests/
-│   └── test_metrics.py     # Testes de métricas, dados e traduções
-├── .streamlit/config.toml  # Tema
+│   └── test_metrics.py     # Tests for metrics, data and translations
+├── .streamlit/config.toml  # Theme
 └── requirements.txt
 ```
 
-## Como rodar
+## How to run
 
-**Windows (atalho):** dê dois cliques em `rodar_dashboard.bat`. Ele cria o ambiente, instala as dependências e abre o dashboard. Para publicar alterações no GitHub, use `publicar_github.bat`.
+**Windows (shortcut):** double-click `rodar_dashboard.bat`. It creates the environment, installs dependencies and opens the dashboard. To push changes to GitHub, use `publicar_github.bat`.
 
 **Manual:**
 
@@ -107,43 +107,43 @@ python -m venv .venv
 # Windows: .venv\Scripts\activate   |   Linux/Mac: source .venv/bin/activate
 pip install -r requirements.txt
 
-streamlit run app.py          # abre o dashboard em http://localhost:8501
-pytest                        # roda os testes
-python data/generate_data.py  # (opcional) regenera os dados
+streamlit run app.py          # opens the dashboard at http://localhost:8501
+pytest                        # runs the tests
+python data/generate_data.py  # (optional) regenerates the data
 ```
 
-## Dicionário de dados
+## Data dictionary
 
-| Coluna | Descrição |
+| Column | Description |
 |---|---|
-| `ticket_id` | Identificador do chamado (INC100000…) |
-| `opened_at` / `first_response_at` / `resolved_at` | Abertura, primeira resposta e resolução |
+| `ticket_id` | Ticket identifier (INC100000…) |
+| `opened_at` / `first_response_at` / `resolved_at` | Opening, first response and resolution |
 | `status` | Closed, Resolved, In Progress, On Hold, New |
-| `priority` | P1 (crítica) a P4 (baixa) |
-| `category` / `subcategory` | Tipo do problema (8 categorias, 38 subcategorias) |
+| `priority` | P1 (critical) to P4 (low) |
+| `category` / `subcategory` | Issue type (8 categories, 38 subcategories) |
 | `channel` | Portal, Email, Phone, Chat, Monitoring |
-| `requester_department` / `site` | Departamento e unidade do solicitante |
-| `support_level` / `assigned_team` / `assigned_agent` | Nível (N1–N3), equipe e analista |
-| `escalated` / `reassignment_count` / `reopened` | Escalonamento, nº de reatribuições, reabertura |
-| `sla_*_target_h` / `sla_*_breached` | Metas de SLA (h) e indicação de violação |
-| `csat_score` | Nota de satisfação de 1 a 5 (vazio = não respondeu) |
+| `requester_department` / `site` | Requester's department and site |
+| `support_level` / `assigned_team` / `assigned_agent` | Level (N1–N3), team and agent |
+| `escalated` / `reassignment_count` / `reopened` | Escalation, number of reassignments, reopening |
+| `sla_*_target_h` / `sla_*_breached` | SLA targets (h) and breach flag |
+| `csat_score` | Satisfaction score 1–5 (empty = no answer) |
 
-**Metas de SLA:** P1 4 h, P2 8 h, P3 24 h, P4 72 h (resolução); P1 15 min, P2 1 h, P3 4 h, P4 8 h (1ª resposta).
+**SLA targets:** P1 4 h, P2 8 h, P3 24 h, P4 72 h (resolution); P1 15 min, P2 1 h, P3 4 h, P4 8 h (first response).
 
-## Sobre os dados
+## About the data
 
-Os dados são **sintéticos**: empresa, pessoas e chamados são fictícios. Eles foram gerados para reproduzir padrões comuns em service desks reais, o que permite mostrar a análise completa sem expor dados de nenhuma empresa.
+The data is **synthetic**: the company, people and tickets are fictional. It was generated to reproduce patterns common in real service desks, so the full analysis can be shown without exposing any company's data.
 
-## Próximos passos
+## Next steps
 
-- Previsão de volume semanal (séries temporais) para dimensionar a escala
-- Classificação automática de chamados com LLM a partir do texto da descrição
-- Deploy no Streamlit Community Cloud
+- Weekly volume forecasting (time series) for staffing
+- Automatic ticket classification with an LLM from the description text
+- Deploy to Streamlit Community Cloud
 
-## Autor
+## Author
 
-**Pedro Ricardo**, certificado *Análise de Dados com IA*, Asimov Academy (2026)
+**Pedro Ricardo**, *Data Analysis with AI* certificate, Asimov Academy (2026)
 
 [GitHub](https://github.com/PedroPato96)
 
-Licença [MIT](LICENSE).
+[MIT](LICENSE) license.
