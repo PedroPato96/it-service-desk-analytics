@@ -95,9 +95,9 @@ def sla_text_color(v) -> str:
 
 
 def table(frame: pd.DataFrame, sla_cols=(), formats=None, amber_above: dict | None = None) -> None:
-    sty = frame.style.format(precision=1, na_rep="–", **DEC)
-    if formats:
-        sty = sty.format(formats, na_rep="–", **DEC)
+    fmt = {c: "{:,.1f}" for c in frame.select_dtypes("number").columns}
+    fmt.update(formats or {})
+    sty = frame.style.format(fmt, na_rep="–", **DEC)
     for c in sla_cols:
         sty = sty.map(sla_text_color, subset=[c])
     for c, limit in (amber_above or {}).items():
@@ -172,8 +172,9 @@ with tabs[0]:
     fig.add_scatter(x=x, y=[SLA_TARGET] * len(trend), name=f"{t('target', lang)} {SLA_TARGET}%", mode="lines",
                     line=dict(color=ui.MUTED, dash="dot", width=1), hoverinfo="skip", secondary_y=True)
     fig.update_yaxes(title_text=t("tickets", lang), secondary_y=False)
-    fig.update_yaxes(title_text=t("sla_res_pct", lang), range=[0, 100], secondary_y=True, showgrid=False)
-    fig.update_layout(bargap=0.25)
+    fig.update_yaxes(title_text=t("sla_res_pct", lang), range=[0, 100], tickmode="linear", tick0=0, dtick=20,
+                     secondary_y=True, showgrid=False)
+    fig.update_layout(bargap=0.25, margin=dict(r=64))
     chart(fig, 400)
 
     section("backlog_title", "note_backlog")

@@ -169,7 +169,7 @@ p.sec-note {{ color: {MUTED}; font-size: .86rem; margin: 0 0 .6rem; max-width: 7
 # Plotly template
 # --------------------------------------------------------------------------- #
 def register_plotly_template() -> None:
-    axis = dict(gridcolor=LINE, linecolor=LINE, zerolinecolor=LINE, tickcolor=LINE,
+    axis = dict(automargin=True, gridcolor=LINE, linecolor=LINE, zerolinecolor=LINE, tickcolor=LINE,
                 title=dict(font=dict(color=MUTED, size=12)), tickfont=dict(color=MUTED, size=11))
     pio.templates["nimbus"] = go.layout.Template(layout=dict(
         paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
@@ -180,7 +180,7 @@ def register_plotly_template() -> None:
                     orientation="h", yanchor="bottom", y=1.02, x=0, title=dict(text="")),
         hoverlabel=dict(bgcolor=PANEL, bordercolor=LINE, font=dict(family=FONT_MONO.replace("'", ""),
                                                                     color=TEXT, size=12)),
-        margin=dict(l=8, r=8, t=48, b=8),
+        margin=dict(l=64, r=24, t=48, b=40),
         coloraxis=dict(colorbar=dict(outlinewidth=0, tickfont=dict(color=MUTED))),
     ))
     pio.templates.default = "nimbus"
