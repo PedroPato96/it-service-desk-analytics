@@ -1,17 +1,17 @@
-# 🛠️ IT Service Desk Analytics
+# IT Service Desk Analytics
 
-**Português** · [English](README.en.md) · [日本語](README.ja.md)
+**Português** | [English](README.en.md) | [日本語](README.ja.md)
 
 Dashboard interativo e análise de desempenho de um service desk de TI: SLA, backlog, demanda, carga da equipe e satisfação dos usuários. Tudo isso em um app Streamlit em **três idiomas (PT / EN / JA)**.
 
-> Projeto de portfólio desenvolvido ao concluir a trilha **Análise de Dados com IA** da [Asimov Academy](https://asimov.academy) (dez/2026). Toda a análise foi construída com apoio de IA generativa (Claude Code), da geração dos dados à redação dos insights.
+> Projeto de portfólio desenvolvido ao concluir a trilha **Análise de Dados com IA** da [Asimov Academy](https://asimov.academy) (dez/2026).
 
 <!-- Depois de rodar o app, salve um print em docs/dashboard.png e descomente a linha abaixo -->
 <!-- ![Dashboard](docs/dashboard.png) -->
 
 ---
 
-## 🎯 O problema
+## O problema
 
 A **Nimbus Logística S.A.** (empresa fictícia, ~1.800 funcionários, 5 unidades) recebe cerca de **480 chamados de TI por mês**. A gerência quer responder:
 
@@ -21,7 +21,7 @@ A **Nimbus Logística S.A.** (empresa fictícia, ~1.800 funcionários, 5 unidade
 4. A carga está bem distribuída entre os analistas?
 5. O que mais afeta a satisfação do usuário?
 
-## 📊 Principais resultados (base completa, jan/2025 – nov/2026)
+## Principais resultados (base completa, jan/2025 – nov/2026)
 
 | Indicador | Valor |
 |---|---|
@@ -44,43 +44,41 @@ A **Nimbus Logística S.A.** (empresa fictícia, ~1.800 funcionários, 5 unidade
 
 **Recomendações:** base de conhecimento de ERP para o N1 e dono único por chamado, reforço de escala às segundas, monitoramento do índice de carga por analista, planejamento de capacidade antecipado e incentivo ao chat para demandas simples.
 
-> Os insights da aba **💡 Insights** são **calculados automaticamente** a partir dos filtros. Mude o período ou a categoria e o texto se atualiza.
+> Os insights da aba **Insights** são **calculados automaticamente** a partir dos filtros. Mude o período ou a categoria e o texto se atualiza.
 
-## 🖥️ O dashboard
+## O dashboard
 
 | Aba | O que mostra |
 |---|---|
-| 📊 Visão geral | 10 KPIs com variação vs. período anterior, volume mensal × SLA, backlog diário |
-| ⏱️ SLA | Cumprimento por prioridade e categoria, distribuição dos tempos de resolução |
-| 📥 Demanda | Mapa de calor dia × hora, volume por categoria, canal, departamento e unidade |
-| 👥 Equipe | Carga por analista, índice de carga, SLA e CSAT individuais |
-| ⭐ Satisfação | Distribuição de notas, fatores que derrubam o CSAT, tendência mensal |
-| 💡 Insights | Achados automáticos, recomendações e metodologia |
-| 🗂️ Dados | Amostra dos dados filtrados e download em CSV |
+| Visão geral | 10 KPIs com variação vs. período anterior, volume mensal × SLA, backlog diário |
+| SLA | Cumprimento por prioridade e categoria, distribuição dos tempos de resolução |
+| Demanda | Mapa de calor dia × hora, volume por categoria, canal, departamento e unidade |
+| Equipe | Carga por analista, índice de carga, SLA e CSAT individuais |
+| Satisfação | Distribuição de notas, fatores que derrubam o CSAT, tendência mensal |
+| Insights | Achados automáticos, recomendações e metodologia |
+| Dados | Amostra dos dados filtrados e download em CSV |
 
 Filtros: período, categoria, prioridade, equipe e canal. Idioma: seletor no topo da barra lateral.
 
-## 🧰 Stack
+## Stack
 
-- **Python** · **pandas** · **NumPy**: geração de dados e métricas
+- **Python**, **pandas** e **NumPy**: geração de dados e métricas
 - **Streamlit**: aplicação web
 - **Plotly**: gráficos interativos
 - **pytest**: testes da camada de métricas
-- **Claude Code**: desenvolvimento assistido por IA
+- **Claude Code**: apoio no desenvolvimento
 
-## 🤖 Como a IA foi usada
-
-Seguindo o fluxo ensinado na trilha (*Análise de dados em 10 minutos com Claude Code*, *Seu Primeiro Dashboard com IA*):
+## Processo
 
 1. **Desenho do cenário:** definição da empresa fictícia, das métricas de service desk (SLA, FCR, backlog, CSAT) e dos padrões a esconder nos dados.
 2. **Geração dos dados:** script reproduzível com sazonalidade, incidente, crise de capacidade e gargalos.
 3. **Exploração e métricas:** camada de métricas em pandas, separada da interface e coberta por testes.
 4. **Dashboard:** app Streamlit com filtros, tradução para três idiomas e insights gerados a partir dos dados.
-5. **Validação humana:** conferência dos números, das definições de KPI e da coerência das recomendações.
+5. **Revisão:** conferência dos números, das definições de KPI e da coerência das recomendações.
 
 O arquivo [`CLAUDE.md`](CLAUDE.md) documenta as convenções do projeto para o Claude Code.
 
-## 📁 Estrutura
+## Estrutura
 
 ```
 it-service-desk-analytics/
@@ -98,7 +96,7 @@ it-service-desk-analytics/
 └── requirements.txt
 ```
 
-## ▶️ Como rodar
+## Como rodar
 
 **Windows (atalho):** dê dois cliques em `rodar_dashboard.bat`. Ele cria o ambiente, instala as dependências e abre o dashboard. Para publicar alterações no GitHub, use `publicar_github.bat`.
 
@@ -116,7 +114,7 @@ pytest                        # roda os testes
 python data/generate_data.py  # (opcional) regenera os dados
 ```
 
-## 📖 Dicionário de dados
+## Dicionário de dados
 
 | Coluna | Descrição |
 |---|---|
@@ -132,21 +130,21 @@ python data/generate_data.py  # (opcional) regenera os dados
 | `sla_*_target_h` / `sla_*_breached` | Metas de SLA (h) e indicação de violação |
 | `csat_score` | Nota de satisfação de 1 a 5 (vazio = não respondeu) |
 
-**Metas de SLA:** P1 4 h · P2 8 h · P3 24 h · P4 72 h (resolução); P1 15 min · P2 1 h · P3 4 h · P4 8 h (1ª resposta).
+**Metas de SLA:** P1 4 h, P2 8 h, P3 24 h, P4 72 h (resolução); P1 15 min, P2 1 h, P3 4 h, P4 8 h (1ª resposta).
 
-## ⚠️ Sobre os dados
+## Sobre os dados
 
 Os dados são **sintéticos**: empresa, pessoas e chamados são fictícios. Eles foram gerados para reproduzir padrões comuns em service desks reais, o que permite mostrar a análise completa sem expor dados de nenhuma empresa.
 
-## 🚀 Próximos passos
+## Próximos passos
 
 - Previsão de volume semanal (séries temporais) para dimensionar a escala
 - Classificação automática de chamados com LLM a partir do texto da descrição
 - Deploy no Streamlit Community Cloud
 
-## 👤 Autor
+## Autor
 
-**Pedro Ricardo** · Certificado *Análise de Dados com IA*, Asimov Academy (2026)
+**Pedro Ricardo**, certificado *Análise de Dados com IA*, Asimov Academy (2026)
 
 [GitHub](https://github.com/PedroPato96)
 

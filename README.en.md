@@ -1,17 +1,17 @@
-# 🛠️ IT Service Desk Analytics
+# IT Service Desk Analytics
 
-[Português](README.md) · **English** · [日本語](README.ja.md)
+[Português](README.md) | **English** | [日本語](README.ja.md)
 
 An interactive dashboard and performance analysis of an IT service desk: SLA, backlog, demand, team workload and user satisfaction, in a Streamlit app available in **three languages (PT / EN / JA)**.
 
-> Portfolio project built after completing the **Data Analysis with AI** track at [Asimov Academy](https://asimov.academy) (Dec 2026). The whole analysis was built with generative AI assistance (Claude Code), from data generation to writing the insights.
+> Portfolio project built after completing the **Data Analysis with AI** track at [Asimov Academy](https://asimov.academy) (Dec 2026).
 
 <!-- After running the app, save a screenshot to docs/dashboard.png and uncomment the line below -->
 <!-- ![Dashboard](docs/dashboard.png) -->
 
 ---
 
-## 🎯 The problem
+## The problem
 
 **Nimbus Logística S.A.** (a fictional company, ~1,800 employees, 5 sites) receives about **480 IT tickets per month**. Management wants to know:
 
@@ -21,7 +21,7 @@ An interactive dashboard and performance analysis of an IT service desk: SLA, ba
 4. Is the workload fairly distributed among agents?
 5. What affects user satisfaction the most?
 
-## 📊 Key results (full dataset, Jan 2025 – Nov 2026)
+## Key results (full dataset, Jan 2025 – Nov 2026)
 
 | Metric | Value |
 |---|---|
@@ -44,43 +44,41 @@ An interactive dashboard and performance analysis of an IT service desk: SLA, ba
 
 **Recommendations:** an ERP knowledge base for N1 and a single owner per ticket, extra staff on Mondays, tracking a per-agent load index, earlier capacity planning, and promoting chat for simple requests.
 
-> The **💡 Insights** tab is **computed automatically** from the filters. Change the period or category and the text updates.
+> The **Insights** tab is **computed automatically** from the filters. Change the period or category and the text updates.
 
-## 🖥️ The dashboard
+## The dashboard
 
 | Tab | What it shows |
 |---|---|
-| 📊 Overview | 10 KPIs with change vs. previous period, monthly volume × SLA, daily backlog |
-| ⏱️ SLA | Compliance by priority and category, resolution-time distribution |
-| 📥 Demand | Weekday × hour heatmap, volume by category, channel, department and site |
-| 👥 Team | Load per agent, load index, individual SLA and CSAT |
-| ⭐ Satisfaction | Score distribution, what drags CSAT down, monthly trend |
-| 💡 Insights | Automatic findings, recommendations and methodology |
-| 🗂️ Data | Filtered data preview and CSV download |
+| Overview | 10 KPIs with change vs. previous period, monthly volume × SLA, daily backlog |
+| SLA | Compliance by priority and category, resolution-time distribution |
+| Demand | Weekday × hour heatmap, volume by category, channel, department and site |
+| Team | Load per agent, load index, individual SLA and CSAT |
+| Satisfaction | Score distribution, what drags CSAT down, monthly trend |
+| Insights | Automatic findings, recommendations and methodology |
+| Data | Filtered data preview and CSV download |
 
 Filters: period, category, priority, team and channel. Language: selector at the top of the sidebar.
 
-## 🧰 Stack
+## Stack
 
-- **Python** · **pandas** · **NumPy**: data generation and metrics
+- **Python**, **pandas** and **NumPy**: data generation and metrics
 - **Streamlit**: web app
 - **Plotly**: interactive charts
 - **pytest**: tests for the metrics layer
-- **Claude Code**: AI-assisted development
+- **Claude Code**: development support
 
-## 🤖 How AI was used
-
-Following the workflow taught in the track (*Data analysis in 10 minutes with Claude Code*, *Your First Dashboard with AI*):
+## Process
 
 1. **Scenario design:** the fictional company, the service-desk metrics (SLA, FCR, backlog, CSAT) and the patterns to hide in the data.
 2. **Data generation:** a reproducible script with seasonality, an incident, a capacity crisis and bottlenecks.
 3. **Exploration and metrics:** a pandas metrics layer, separate from the UI and covered by tests.
 4. **Dashboard:** a Streamlit app with filters, three-language translation and data-driven insights.
-5. **Human review:** checking the numbers, KPI definitions and whether the recommendations hold up.
+5. **Review:** checking the numbers, KPI definitions and whether the recommendations hold up.
 
 [`CLAUDE.md`](CLAUDE.md) documents the project conventions for Claude Code.
 
-## 📁 Structure
+## Structure
 
 ```
 it-service-desk-analytics/
@@ -98,7 +96,7 @@ it-service-desk-analytics/
 └── requirements.txt
 ```
 
-## ▶️ How to run
+## How to run
 
 **Windows (shortcut):** double-click `rodar_dashboard.bat`. It creates the environment, installs dependencies and opens the dashboard. To push changes to GitHub, use `publicar_github.bat`.
 
@@ -116,7 +114,7 @@ pytest                        # runs the tests
 python data/generate_data.py  # (optional) regenerates the data
 ```
 
-## 📖 Data dictionary
+## Data dictionary
 
 | Column | Description |
 |---|---|
@@ -132,21 +130,21 @@ python data/generate_data.py  # (optional) regenerates the data
 | `sla_*_target_h` / `sla_*_breached` | SLA targets (h) and breach flag |
 | `csat_score` | Satisfaction score 1–5 (empty = no answer) |
 
-**SLA targets:** P1 4 h · P2 8 h · P3 24 h · P4 72 h (resolution); P1 15 min · P2 1 h · P3 4 h · P4 8 h (first response).
+**SLA targets:** P1 4 h, P2 8 h, P3 24 h, P4 72 h (resolution); P1 15 min, P2 1 h, P3 4 h, P4 8 h (first response).
 
-## ⚠️ About the data
+## About the data
 
 The data is **synthetic**: the company, people and tickets are fictional. It was generated to reproduce patterns common in real service desks, so the full analysis can be shown without exposing any company's data.
 
-## 🚀 Next steps
+## Next steps
 
 - Weekly volume forecasting (time series) for staffing
 - Automatic ticket classification with an LLM from the description text
 - Deploy to Streamlit Community Cloud
 
-## 👤 Author
+## Author
 
-**Pedro Ricardo** · *Data Analysis with AI* certificate, Asimov Academy (2026)
+**Pedro Ricardo**, *Data Analysis with AI* certificate, Asimov Academy (2026)
 
 [GitHub](https://github.com/PedroPato96)
 

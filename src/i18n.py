@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-LANGUAGES = {"pt": "🇧🇷 Português", "en": "🇺🇸 English", "ja": "🇯🇵 日本語"}
+LANGUAGES = {"pt": "Português", "en": "English", "ja": "日本語"}
 
 TEXT: dict[str, dict[str, str]] = {
     # ------------------------------------------------------------------ app
@@ -12,9 +12,9 @@ TEXT: dict[str, dict[str, str]] = {
         "ja": "ITサービスデスク分析",
     },
     "subtitle": {
-        "pt": "Desempenho do suporte de TI da Nimbus Logística (empresa fictícia) · jan/2025 – nov/2026",
-        "en": "IT support performance at Nimbus Logística (fictional company) · Jan 2025 – Nov 2026",
-        "ja": "Nimbus Logística社（架空の企業）のITサポート実績 · 2025年1月～2026年11月",
+        "pt": "Desempenho do suporte de TI da Nimbus Logística (empresa fictícia), de jan/2025 a nov/2026",
+        "en": "IT support performance at Nimbus Logística (fictional company), Jan 2025 to Nov 2026",
+        "ja": "Nimbus Logística社（架空の企業）のITサポート実績（2025年1月～2026年11月）",
     },
     "synthetic_note": {
         "pt": "Dados sintéticos gerados por `data/generate_data.py`, com padrões realistas de service desk.",
@@ -41,13 +41,13 @@ TEXT: dict[str, dict[str, str]] = {
         "ja": "対象チケット {n:,} 件",
     },
     # ----------------------------------------------------------------- tabs
-    "tab_overview": {"pt": "📊 Visão geral", "en": "📊 Overview", "ja": "📊 概要"},
-    "tab_sla": {"pt": "⏱️ SLA", "en": "⏱️ SLA", "ja": "⏱️ SLA"},
-    "tab_demand": {"pt": "📥 Demanda", "en": "📥 Demand", "ja": "📥 需要"},
-    "tab_team": {"pt": "👥 Equipe", "en": "👥 Team", "ja": "👥 チーム"},
-    "tab_csat": {"pt": "⭐ Satisfação", "en": "⭐ Satisfaction", "ja": "⭐ 満足度"},
-    "tab_insights": {"pt": "💡 Insights", "en": "💡 Insights", "ja": "💡 インサイト"},
-    "tab_data": {"pt": "🗂️ Dados", "en": "🗂️ Data", "ja": "🗂️ データ"},
+    "tab_overview": {"pt": "Visão geral", "en": "Overview", "ja": "概要"},
+    "tab_sla": {"pt": "SLA", "en": "SLA", "ja": "SLA"},
+    "tab_demand": {"pt": "Demanda", "en": "Demand", "ja": "需要"},
+    "tab_team": {"pt": "Equipe", "en": "Team", "ja": "チーム"},
+    "tab_csat": {"pt": "Satisfação", "en": "Satisfaction", "ja": "満足度"},
+    "tab_insights": {"pt": "Insights", "en": "Insights", "ja": "インサイト"},
+    "tab_data": {"pt": "Dados", "en": "Data", "ja": "データ"},
     # ----------------------------------------------------------------- KPIs
     "kpi_tickets": {"pt": "Chamados", "en": "Tickets", "ja": "チケット数"},
     "kpi_sla_res": {"pt": "SLA de resolução", "en": "Resolution SLA", "ja": "解決SLA達成率"},
@@ -75,6 +75,45 @@ TEXT: dict[str, dict[str, str]] = {
         "pt": "Backlog: chamados abertos no fim de cada dia",
         "en": "Backlog: open tickets at the end of each day",
         "ja": "バックログ：各日終了時点の未解決チケット数",
+    },
+    "snapshot_label": {"pt": "Extração", "en": "Snapshot", "ja": "抽出日時"},
+    "sev_high": {"pt": "alto", "en": "high", "ja": "高"},
+    "sev_medium": {"pt": "médio", "en": "medium", "ja": "中"},
+    "sev_low": {"pt": "baixo", "en": "low", "ja": "低"},
+    "board_note": {
+        "pt": "Variação contra o período anterior de mesma duração. Borda esquerda: verde na meta de 85%, âmbar até 10 pp abaixo, vermelho abaixo disso.",
+        "en": "Change vs. the previous period of equal length. Left edge: green at the 85% target, amber up to 10 pp below, red beyond that.",
+        "ja": "同じ長さの前期間との比較。左端の色：緑は目標85%以上、琥珀は10pt以内の未達、赤はそれ以上の未達。",
+    },
+    "note_monthly": {
+        "pt": "Barras: chamados abertos no mês. Linha: % resolvidos dentro do SLA. Pontilhado: meta de 85%.",
+        "en": "Bars: tickets opened in the month. Line: % resolved within SLA. Dotted: 85% target.",
+        "ja": "棒：月内の起票数。線：SLA内に解決した割合。点線：目標85%。",
+    },
+    "note_backlog": {
+        "pt": "Chamados abertos e ainda não resolvidos ao fim de cada dia, com média móvel de 7 dias.",
+        "en": "Tickets opened and not yet resolved at the end of each day, with a 7-day moving average.",
+        "ja": "各日終了時点で未解決のチケット数と7日移動平均。",
+    },
+    "note_sla_cat": {
+        "pt": "Em vermelho, categorias abaixo da meta de 85%.",
+        "en": "Categories below the 85% target are shown in red.",
+        "ja": "赤は目標85%未満のカテゴリ。",
+    },
+    "note_resolution": {
+        "pt": "Cada caixa cobre a metade central dos tempos de resolução. Escala logarítmica.",
+        "en": "Each box covers the middle half of resolution times. Log scale.",
+        "ja": "箱は解決時間の中央50%を示す。対数スケール。",
+    },
+    "note_heatmap": {
+        "pt": "Total de chamados abertos em cada combinação de dia da semana e hora.",
+        "en": "Total tickets opened for each weekday and hour combination.",
+        "ja": "曜日と時間帯の組み合わせごとの起票数合計。",
+    },
+    "note_csat_drivers": {
+        "pt": "CSAT médio dos chamados com e sem cada fator.",
+        "en": "Average CSAT of tickets with and without each factor.",
+        "ja": "各要因の有無によるCSAT平均の比較。",
     },
     "rolling_7d": {"pt": "Média móvel 7 dias", "en": "7-day moving average", "ja": "7日移動平均"},
     "tickets": {"pt": "Chamados", "en": "Tickets", "ja": "チケット数"},
@@ -160,7 +199,7 @@ TEXT: dict[str, dict[str, str]] = {
     "col_load": {"pt": "Índice de carga", "en": "Load index", "ja": "負荷指数"},
     # --------------------------------------------------------------- data tab
     "data_preview": {"pt": "Amostra dos dados filtrados", "en": "Filtered data preview", "ja": "フィルター後データのプレビュー"},
-    "download_csv": {"pt": "⬇️ Baixar CSV filtrado", "en": "⬇️ Download filtered CSV", "ja": "⬇️ フィルター後のCSVをダウンロード"},
+    "download_csv": {"pt": "Baixar CSV filtrado", "en": "Download filtered CSV", "ja": "フィルター後のCSVをダウンロード"},
     "dictionary": {"pt": "Dicionário de dados", "en": "Data dictionary", "ja": "データ辞書"},
     # ----------------------------------------------------------- insights
     "insights_intro": {
