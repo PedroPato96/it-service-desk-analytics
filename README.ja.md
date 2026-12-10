@@ -1,6 +1,6 @@
 # ITサービスデスク分析（IT Service Desk Analytics）
 
-[Português](README.md) | [English](README.en.md) | **日本語**
+[Português](README.pt.md) | [English](README.md) | **日本語**
 
 ITサービスデスクの実績を分析するインタラクティブなダッシュボードです。SLA、バックログ、需要、チームの負荷、利用者満足度、そしてハードウェア資産と更新計画を、**3言語（ポルトガル語・英語・日本語）**に対応したStreamlitアプリで可視化します。
 
@@ -55,6 +55,26 @@ ITサービスデスクの実績を分析するインタラクティブなダッ
 
 > **インサイト** タブの内容はフィルターに応じて **自動計算** されます。期間やカテゴリを変えると文章も更新されます。
 
+## SQL
+
+同じ問いにSQLでも答えています（[`sql/`](sql/)）。データはPython標準のSQLiteに読み込み、各クエリの結果がpandasの結果と一致することをテストで確認しています。
+
+| クエリ | 答える問い | 使っている技法 |
+|---|---|---|
+| `01_kpis` | 主要KPI | `ROW_NUMBER()` による中央値 |
+| `02_sla_by_category` | SLAが崩れている箇所 | 条件付き集計 |
+| `03_monthly_trend` | 月次推移 | `LAG()` による前月比 |
+| `04_agent_load` | 担当者の負荷（所属チーム比） | `AVG() OVER (PARTITION BY ...)` |
+| `05_csat_drivers` | 満足度を下げる要因 | `UNION ALL` と `CASE` |
+| `06_weekday_hour` | チケットの発生タイミング | `strftime` |
+| `07_hw_rate_by_model` | 100台・年あたりのハードウェア関連チケット | `JOIN`、日付による稼働期間の算出 |
+| `08_refresh_plan` | 交換すべき端末 | 連結したCTE、`CASE` による業務ルール |
+
+```bash
+python -m src.db                      # data/service_desk.db を作成（DBeaverなどで開けます）
+python -m src.db 07_hw_rate_by_model  # クエリを1つ実行して結果を表示
+```
+
 ## ダッシュボード
 
 | タブ | 内容 |
@@ -75,6 +95,7 @@ ITサービスデスクの実績を分析するインタラクティブなダッ
 - **Python**、**pandas**、**NumPy**：データ生成と指標計算
 - **Streamlit**：Webアプリ
 - **Plotly**：インタラクティブなグラフ
+- **SQL（SQLite）**：主要指標をSQLでも算出
 - **pytest**：指標レイヤーのテスト
 - **Claude Code**：開発支援
 
@@ -100,8 +121,10 @@ it-service-desk-analytics/
 ├── src/
 │   ├── metrics.py          # KPIと集計（pandasのみ）
 │   ├── inventory.py        # 資産指標と更新計画
+│   ├── db.py               # CSVをSQLiteに読み込み、sql/ のクエリを実行
 │   ├── ui.py               # テーマ・CSS・UIコンポーネント
 │   └── i18n.py             # ポルトガル語・英語・日本語の翻訳
+├── sql/                    # SQLクエリ8本（KPI、SLA、負荷、資産、更新計画）
 ├── tests/
 │   └── test_metrics.py     # 指標・データ・翻訳のテスト
 ├── .streamlit/config.toml  # テーマ
