@@ -113,3 +113,60 @@ def test_inventory_findings(inv_data):
     now = plan[plan["action"] == "replace_now"]
     assert f["refresh"]["budget"] == now["replacement_cost_brl"].sum()
     assert (now["warranty_state"] == "expired").all()
+
+
+# --------------------------------------------------------------------------- #
+# SQL layer: every query must agree with the pandas metrics
+# --------------------------------------------------------------------------- #
+from src import db  # noqa: E402
+
+
+@pytest.fixture(scope="module")
+def sql(inv_data, tmp_path_factory):
+    raw, tickets, inv = inv_data
+    folder = tmp_path_factory.mktemp("sql")
+    emp, inv_df, tick_df = build_inventory(raw)
+    tick_df.to_csv(folder / "tickets.csv", index=False)
+    inv_df.to_csv(folder / "inventory.csv", index=False)
+    emp.to_csv(folder / "employees.csv", index=False)
+    return db.connect(folder), tickets, inv
+
+
+def test_every_sql_file_runs(sql):
+    con, _, _ = sql
+    for name in db.query_names():
+        assert len(db.run(con, name)) > 0, name
+
+
+def test_sql_kpis_match_pandas(sql):
+    con, tickets, _ = sql
+    row = db.run(con, "01_kpis").iloc[0]
+    k = m.kpis(tickets)
+    assert row["tickets"] == k.tickets
+    assert row["open_backlog"] == k.open_backlog
+    assert row["sla_resolution_pct"] == pytest.approx(k.sla_resolution_pct, abs=0.05)
+    assert row["median_resolution_h"] == pytest.approx(k.median_resolution_h, abs=0.05)
+    assert row["fcr_pct"] == pytest.approx(k.fcr_pct, abs=0.05)
+
+
+def test_sql_agent_load_matches_pandas(sql):
+    con, tickets, _ = sql
+    s = db.run(con, "04_agent_load").set_index("assigned_agent")["load_index"]
+    p = m.agent_table(tickets).set_index("assigned_agent")["load_index"]
+    assert (s - p.reindex(s.index)).abs().max() < 0.01
+
+
+def test_sql_model_rates_match_pandas(sql):
+    con, tickets, inv = sql
+    s = db.run(con, "07_hw_rate_by_model").set_index("model")["rate_per_100"]
+    p = iv.rate_by_model(tickets, inv).set_index("model")["rate_per_100"]
+    assert (s - p.reindex(s.index)).abs().max() < 0.06
+
+
+def test_sql_refresh_plan_matches_pandas(sql):
+    con, tickets, inv = sql
+    s = db.run(con, "08_refresh_plan")[["asset_id", "action"]]
+    p = iv.refresh_plan(tickets, inv)[["asset_id", "action"]]
+    merged = s.merge(p, on="asset_id", suffixes=("_sql", "_pandas"))
+    assert len(merged) == len(p)
+    assert (merged["action_sql"] == merged["action_pandas"]).all()
